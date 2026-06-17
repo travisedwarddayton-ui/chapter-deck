@@ -1,0 +1,31 @@
+digraph KG {
+graph [bgcolor="#0B1020", overlap=false, splines=true, sep="+12", K=0.85, pad=0.4];
+node [shape=ellipse, style="filled", fontname="Helvetica", fontsize=13, margin="0.13,0.07"];
+edge [fontname="Helvetica", fontsize=10, arrowsize=0.65, penwidth=1.2];
+"n0" [label="AI", fillcolor="#10192e", color="#33415e", fontcolor="#8fa0c2", penwidth=1.0];
+"n1" [label="paradigm shift", fillcolor="#10192e", color="#33415e", fontcolor="#8fa0c2", penwidth=1.0];
+"n2" [label="problem space", fillcolor="#10192e", color="#33415e", fontcolor="#8fa0c2", penwidth=1.0];
+"n3" [label="software engineering", fillcolor="#10192e", color="#33415e", fontcolor="#8fa0c2", penwidth=1.0];
+"n4" [label="architecture", fillcolor="#10192e", color="#33415e", fontcolor="#8fa0c2", penwidth=1.0];
+"n5" [label="industry", fillcolor="#10192e", color="#33415e", fontcolor="#8fa0c2", penwidth=1.0];
+"n6" [label="thinking", fillcolor="#10192e", color="#33415e", fontcolor="#8fa0c2", penwidth=1.0];
+"n7" [label="bias", fillcolor="#10192e", color="#33415e", fontcolor="#8fa0c2", penwidth=1.0];
+"n8" [label="code", fillcolor="#173a5e", color="#5B8DEF", fontcolor="#FFFFFF", penwidth=2.6];
+"n9" [label="documentation", fillcolor="#173a5e", color="#5B8DEF", fontcolor="#FFFFFF", penwidth=2.6];
+"n0" -> "n1" [label="is a", color="#33415e", fontcolor="#6b7a99"];
+"n1" -> "n2" [label="changes way of thinking about", color="#33415e", fontcolor="#6b7a99"];
+"n1" -> "n5" [label="affects", color="#33415e", fontcolor="#6b7a99"];
+"n3" -> "n4" [label="related to", color="#33415e", fontcolor="#6b7a99"];
+"n7" -> "n3" [label="in", color="#33415e", fontcolor="#6b7a99"];
+"n7" -> "n4" [label="in", color="#33415e", fontcolor="#6b7a99"];
+"n6" -> "n2" [label="about", color="#33415e", fontcolor="#6b7a99"];
+"n0" -> "n6" [label="affects", color="#33415e", fontcolor="#6b7a99"];
+"n0" -> "n4" [label="enables", color="#33415e", fontcolor="#6b7a99"];
+"n0" -> "n2" [label="transforms", color="#33415e", fontcolor="#6b7a99"];
+"n0" -> "n6" [label="redefines", color="#33415e", fontcolor="#6b7a99"];
+"n0" -> "n3" [label="enhances", color="#33415e", fontcolor="#6b7a99"];
+"n1" -> "n6" [label="represents", color="#33415e", fontcolor="#6b7a99"];
+"n5" -> "n1" [label="influences", color="#33415e", fontcolor="#6b7a99"];
+"n8" -> "n9" [label="serves as", color="#5B8DEF", fontcolor="#cdd8f0"];
+"n0" -> "n8" [label="indexes", color="#5B8DEF", fontcolor="#cdd8f0"];
+}

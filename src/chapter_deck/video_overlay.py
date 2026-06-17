@@ -76,15 +76,77 @@ def render_diagram(spec: dict, out_png: pathlib.Path):
     subprocess.run(["dot", "-Tpng", "-Gdpi=200", str(dot), "-o", str(out_png)], check=True)
 
 
+# ---------- knowledge-graph modality: a CUMULATIVE concept graph that grows across chapters ----------
+def derive_kg(text: str, prior: list) -> dict:
+    pri = ", ".join(sorted(set(prior))[:40]) or "(none yet)"
+    return llm.chat_json(
+        "You build a knowledge graph of CONCEPTS and their RELATIONSHIPS from a transcript chapter, "
+        "in the speaker's own terms. Never invent.",
+        f"Concepts already on the graph (link to these when the speaker connects ideas): {pri}\n\n"
+        f"Chapter transcript:\n{text}\n\n"
+        f"Return JSON: {{\"concepts\": [\"label\", ...], \"relationships\": "
+        f"[{{\"from\": \"label\", \"to\": \"label\", \"rel\": \"1-3 word relation\"}}]}}. "
+        f"4-8 concepts, each a 1-4 word noun phrase the speaker actually used. Relationships may link new "
+        f"concepts to each other OR to already-on-graph concepts. Everything grounded in the chapter text.",
+        max_tokens=600,
+    )
+
+
+def render_kg(nodes: dict, edges: list, current: int, out_png: pathlib.Path):
+    def esc(s): return str(s).replace('"', '\\"')
+    L = ["digraph KG {",
+         'graph [bgcolor="#0B1020", overlap=false, splines=true, sep="+12", K=0.85, pad=0.4];',
+         'node [shape=ellipse, style="filled", fontname="Helvetica", fontsize=13, margin="0.13,0.07"];',
+         'edge [fontname="Helvetica", fontsize=10, arrowsize=0.65, penwidth=1.2];']
+    for n in nodes.values():
+        if n["chapter"] == current:  # this chapter's new concepts: bright
+            L.append(f'"{n["id"]}" [label="{esc(n["label"])}", fillcolor="#173a5e", color="#5B8DEF", '
+                     f'fontcolor="#FFFFFF", penwidth=2.6];')
+        else:                         # earlier concepts: present but dimmed
+            L.append(f'"{n["id"]}" [label="{esc(n["label"])}", fillcolor="#10192e", color="#33415e", '
+                     f'fontcolor="#8fa0c2", penwidth=1.0];')
+    for a, b, rel, _ in edges:
+        hot = nodes[a]["chapter"] == current or nodes[b]["chapter"] == current
+        col, fc = ("#5B8DEF", "#cdd8f0") if hot else ("#33415e", "#6b7a99")
+        L.append(f'"{nodes[a]["id"]}" -> "{nodes[b]["id"]}" [label="{esc(rel)}", color="{col}", fontcolor="{fc}"];')
+    L.append("}")
+    dot = out_png.with_suffix(".dot"); dot.write_text("\n".join(L))
+    subprocess.run(["dot", "-Kneato", "-Tpng", "-Gdpi=140", str(dot), "-o", str(out_png)], check=True)
+
+
+def build_kg(run_dir: pathlib.Path, chapters: list):
+    vis = run_dir / "visuals"; vis.mkdir(parents=True, exist_ok=True)
+    nodes, edges = {}, []
+    norm = lambda l: re.sub(r"\s+", " ", str(l).strip().lower())
+
+    def add(lbl, i):
+        k = norm(lbl)
+        if k and k not in nodes:
+            nodes[k] = {"id": f"n{len(nodes)}", "label": str(lbl).strip(), "chapter": i}
+        return k
+
+    for i, ch in enumerate(chapters):
+        spec = derive_kg(ch["text"], [n["label"] for n in nodes.values()])
+        for c in spec.get("concepts", []):
+            add(c, i)
+        for r in spec.get("relationships", []):
+            a, b = add(r.get("from", ""), i), add(r.get("to", ""), i)
+            if a and b and a != b:
+                edges.append((a, b, str(r.get("rel", "")).strip(), i))
+        render_kg(nodes, edges, i, vis / f"{ch['id']}_kg.png")
+        print(f"  {ch['id']} kg: {len(nodes)} total concepts, {len(edges)} relationships")
+    return nodes, edges
+
+
 def _dt(text: str) -> str:
     return re.sub(r"[':]", " ", text).replace("\\", "")
 
 
-def composite(run_dir: pathlib.Path, video: str, chapters: list, dur: float):
+def composite(run_dir: pathlib.Path, video: str, chapters: list, dur: float, suffix: str = "_diagram"):
     vis = run_dir / "visuals"
     inputs = ["-i", video]
     for ch in chapters:
-        inputs += ["-loop", "1", "-i", str(vis / f"{ch['id']}_diagram.png")]
+        inputs += ["-loop", "1", "-i", str(vis / f"{ch['id']}{suffix}.png")]
 
     # camera region as a framed card (16:9, YouTube-native), vertically centered in the right column
     camw = RW
@@ -129,15 +191,15 @@ def composite(run_dir: pathlib.Path, video: str, chapters: list, dur: float):
     return out
 
 
-def composite_shorts(run_dir: pathlib.Path, video: str, chapters: list, dur: float):
+def composite_shorts(run_dir: pathlib.Path, video: str, chapters: list, dur: float, suffix: str = "_diagram"):
     """Vertical 9:16 Shorts cut (1080x1920): TOP half = footage (cover-cropped), BOTTOM half =
-    the chapter's C4 diagram, swapping at timecodes."""
+    the chapter's illustration (suffix selects modality: _diagram=C4, _kg=knowledge graph)."""
     W, H, TOP = 1080, 1920, 960
-    bx, by, bw, bh = 40, 1015, 1000, 855  # bottom diagram region
+    bx, by, bw, bh = 40, 1015, 1000, 855  # bottom illustration region
     vis = run_dir / "visuals"
     inputs = ["-i", video]
     for ch in chapters:
-        inputs += ["-loop", "1", "-i", str(vis / f"{ch['id']}_diagram.png")]
+        inputs += ["-loop", "1", "-i", str(vis / f"{ch['id']}{suffix}.png")]
     fc = [f"color=c=0x0B1020:s={W}x{H}:r={FPS}:d={dur+1:.0f}[bg]",
           # top: cover-crop the landscape footage to fill the top half
           f"[0:v]scale={W}:{TOP}:force_original_aspect_ratio=increase,crop={W}:{TOP},setsar=1[cam]",
@@ -179,9 +241,15 @@ def main():
     segments = json.loads((run_dir / "segments.json").read_text())
     dur = segments[-1]["end"]
     mode = sys.argv[3] if len(sys.argv) > 3 else ""
-    if mode in ("recompose", "shorts"):  # reuse verified chapters/diagrams
+    if mode in ("recompose", "shorts", "shorts_kg"):  # reuse verified chapters
         chapters = json.loads((run_dir / "chapters.json").read_text())
-        (composite_shorts if mode == "shorts" else composite)(run_dir, video, chapters, dur)
+        if mode == "shorts_kg":
+            build_kg(run_dir, chapters)                       # cumulative knowledge graph per chapter
+            composite_shorts(run_dir, video, chapters, dur, suffix="_kg")
+        elif mode == "shorts":
+            composite_shorts(run_dir, video, chapters, dur)
+        else:
+            composite(run_dir, video, chapters, dur)
         return
     print(f"[chapter] {len(segments)} segments, {dur:.0f}s")
     chapters = chapter(segments)
