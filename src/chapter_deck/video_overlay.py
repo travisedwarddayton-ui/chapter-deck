@@ -129,13 +129,59 @@ def composite(run_dir: pathlib.Path, video: str, chapters: list, dur: float):
     return out
 
 
+def composite_shorts(run_dir: pathlib.Path, video: str, chapters: list, dur: float):
+    """Vertical 9:16 Shorts cut (1080x1920): TOP half = footage (cover-cropped), BOTTOM half =
+    the chapter's C4 diagram, swapping at timecodes."""
+    W, H, TOP = 1080, 1920, 960
+    bx, by, bw, bh = 40, 1015, 1000, 855  # bottom diagram region
+    vis = run_dir / "visuals"
+    inputs = ["-i", video]
+    for ch in chapters:
+        inputs += ["-loop", "1", "-i", str(vis / f"{ch['id']}_diagram.png")]
+    fc = [f"color=c=0x0B1020:s={W}x{H}:r={FPS}:d={dur+1:.0f}[bg]",
+          # top: cover-crop the landscape footage to fill the top half
+          f"[0:v]scale={W}:{TOP}:force_original_aspect_ratio=increase,crop={W}:{TOP},setsar=1[cam]",
+          f"[bg][cam]overlay=0:0[c0]",
+          # divider line + translucent top strip for the wordmark
+          f"[c0]drawbox=x=0:y={TOP-4}:w={W}:h=6:color=0x5B8DEF@0.85:t=fill,"
+          f"drawbox=x=0:y=0:w={W}:h=52:color=0x0B1020@0.55:t=fill,"
+          f"drawbox=x={bx-10}:y={by-8}:w={bw+20}:h={bh+18}:color=0x1E2A45:t=2[base0]"]
+    cur = "base0"
+    for i, ch in enumerate(chapters):
+        idx = i + 1
+        nxt = f"v{i}"
+        fc.append(f"[{idx}:v]scale={bw}:{bh}:force_original_aspect_ratio=decrease[d{i}]")
+        fc.append(f"[{cur}][d{i}]overlay=x={bx}+({bw}-overlay_w)/2:y={by}+({bh}-overlay_h)/2:"
+                  f"enable='between(t,{ch['start']:.2f},{ch['end']:.2f})'[{nxt}]")
+        cur = nxt
+    fc.append(f"[{cur}]drawtext=fontfile={FONT_B}:text='▸ {_dt(WORDMARK)}':fontcolor=0xC9D4EC:"
+              f"fontsize=24:x=28:y=15[wm]")
+    cur = "wm"
+    for i, ch in enumerate(chapters):
+        nxt = f"h{i}"
+        title = _dt(f"ch.{i+1:02d}  {ch['title']}")
+        fc.append(f"[{cur}]drawtext=fontfile={FONT_B}:text='{title}':fontcolor=0xE8EEF9:fontsize=40:"
+                  f"x=(w-text_w)/2:y={TOP+22}:enable='between(t,{ch['start']:.2f},{ch['end']:.2f})'[{nxt}]")
+        cur = nxt
+    out = run_dir / "overlay_shorts.mp4"
+    cmd = ["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(fc),
+           "-map", f"[{cur}]", "-map", "0:a:0?", "-c:v", "libx264", "-preset", "medium",
+           "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "aac", "-movflags", "+faststart",
+           "-shortest", str(out)]
+    print("[shorts] running ffmpeg (1080x1920)…")
+    subprocess.run(cmd, check=True)
+    print(f"[shorts] -> {out}")
+    return out
+
+
 def main():
     run_dir = pathlib.Path(sys.argv[1]); video = sys.argv[2]
     segments = json.loads((run_dir / "segments.json").read_text())
     dur = segments[-1]["end"]
-    if len(sys.argv) > 3 and sys.argv[3] == "recompose":  # reuse verified chapters/diagrams
+    mode = sys.argv[3] if len(sys.argv) > 3 else ""
+    if mode in ("recompose", "shorts"):  # reuse verified chapters/diagrams
         chapters = json.loads((run_dir / "chapters.json").read_text())
-        composite(run_dir, video, chapters, dur)
+        (composite_shorts if mode == "shorts" else composite)(run_dir, video, chapters, dur)
         return
     print(f"[chapter] {len(segments)} segments, {dur:.0f}s")
     chapters = chapter(segments)
