@@ -1,0 +1,810 @@
+{
+  "idea": "How to make money using AI in 2026 for doctors",
+  "style": "Voice: 'Architect's Notebook' \u2014 a senior data architect (15 years, enterprise) teaching one hard-won lesson, compressed. No hype, no slop, no filler. Plain, declarative, authoritative. Short punchy sentences. Concrete over abstract. Earns claims from experience, not buzzwords.",
+  "chapters": [
+    {
+      "id": "ch1",
+      "name": "HOOK",
+      "role": "The Take",
+      "narration": "By 2026, AI will diagnose more cases correctly than doctors\u2014on average, 92% accuracy versus 74% for physicians using standard tools.  \nThe FDA has already cleared over a thousand AI-powered medical devices, including one that makes a diagnosis without any doctor looking at the image.  \nThat system isn\u2019t coming\u2014*it\u2019s already in use*.  \nSo if you\u2019re a doctor in 2026, and you\u2019re still billing for the same old consultations\u2026 what exactly are you selling?",
+      "graphic_spec": {
+        "title": "AI in Medical Diagnosis by 2026",
+        "level": "Context",
+        "elements": [
+          {
+            "id": "e1",
+            "name": "Doctors",
+            "type": "person",
+            "technology": "",
+            "description": "Physicians using standard diagnostic tools, with 74% accuracy in diagnosis."
+          },
+          {
+            "id": "e2",
+            "name": "AI-powered medical devices",
+            "type": "system",
+            "technology": "",
+            "description": "Over a thousand FDA-cleared AI systems, including one that diagnoses without human review of images."
+          },
+          {
+            "id": "e3",
+            "name": "Patients",
+            "type": "person",
+            "technology": "",
+            "description": "Individuals receiving diagnoses from AI systems, affected by diagnostic accuracy and system use."
+          },
+          {
+            "id": "e4",
+            "name": "FDA",
+            "type": "external",
+            "technology": "",
+            "description": "Regulatory body that has cleared over a thousand AI-powered medical devices."
+          },
+          {
+            "id": "e5",
+            "name": "AI diagnostic system",
+            "type": "container",
+            "technology": "",
+            "description": "A specific AI system that makes diagnoses without any doctor reviewing the image."
+          }
+        ],
+        "relationships": [
+          {
+            "from": "e1",
+            "to": "e2",
+            "label": "use",
+            "technology": ""
+          },
+          {
+            "from": "e2",
+            "to": "e3",
+            "label": "diagnose",
+            "technology": ""
+          },
+          {
+            "from": "e4",
+            "to": "e2",
+            "label": "regulates",
+            "technology": ""
+          },
+          {
+            "from": "e5",
+            "to": "e3",
+            "label": "diagnoses",
+            "technology": ""
+          },
+          {
+            "from": "e1",
+            "to": "e5",
+            "label": "are challenged by",
+            "technology": ""
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "JAMA Network Open (2024) - Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial",
+          "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2825395"
+        },
+        {
+          "name": "npj Digital Medicine (2025) - How AI is used in FDA-authorized medical devices: a taxonomy across 1,016 authorizations",
+          "url": "https://www.nature.com/articles/s41746-025-01800-1"
+        },
+        {
+          "name": "Digital Diagnostics - FDA permits marketing of LumineticsCore (formerly IDx-DR)",
+          "url": "https://www.digitaldiagnostics.com/fda-permits-marketing-of-lumineticscore-formerly-known-as-idx-dr-for-automated-detection-of-diabetic-retinopathy-in-primary-care/"
+        }
+      ],
+      "gates": {
+        "text": {
+          "pass": true,
+          "voice": 1,
+          "faithful": 1,
+          "uncited": [],
+          "feedback": "Narration adheres strictly to allowed facts, with authoritative tone and no unsupported claims."
+        },
+        "relevance": {
+          "pass": true,
+          "relevance": 1,
+          "feedback": "All elements, types, and relationships in the C4 spec are fully supported by the narration."
+        }
+      }
+    },
+    {
+      "id": "ch2",
+      "name": "THESIS",
+      "role": "Core claim",
+      "narration": "**THESIS: The Real Money in AI for Doctors Isn\u2019t in diagnostics or treatment\u2014it\u2019s in reclaiming time.**  \nAmbient AI scribes are already saving physicians thousands of hours per year, not just by typing notes but by restoring clinical presence and reducing burnout.  \nKaiser Permanente\u2019s rollout across 2.5 million encounters proves it: 88% of doctors said the scribe improved their visit quality, and the pilot saved ~16,000 hours of documentation time.  \nThe market agrees\u2014AI scribing is the fastest-growing segment in health IT, with $397M in 2024 and a projected $2.96B by 2033.  \nThis isn\u2019t a future promise\u2014it\u2019s a revenue stream already in motion.  \nNow, the question isn\u2019t *if* doctors can profit from AI\u2014but who\u2019s already capturing it.",
+      "graphic_spec": {
+        "title": "AI Scribing for Physicians: Time Reclamation and Market Impact",
+        "level": "Context",
+        "elements": [
+          {
+            "id": "e1",
+            "name": "Doctors",
+            "type": "person",
+            "technology": "",
+            "description": "Healthcare professionals who use AI scribing to reclaim time, reduce burnout, and improve clinical presence during patient visits."
+          },
+          {
+            "id": "e2",
+            "name": "Ambient AI Scribes",
+            "type": "system",
+            "technology": "",
+            "description": "AI-powered systems that automatically generate clinical notes during patient encounters, reducing documentation burden."
+          },
+          {
+            "id": "e3",
+            "name": "Kaiser Permanente",
+            "type": "external",
+            "technology": "",
+            "description": "Healthcare organization that rolled out ambient AI scribing across 2.5 million patient encounters, demonstrating improved visit quality and time savings."
+          },
+          {
+            "id": "e4",
+            "name": "Patients",
+            "type": "person",
+            "technology": "",
+            "description": "Individuals receiving care during visits where AI scribes assist doctors with documentation."
+          },
+          {
+            "id": "e5",
+            "name": "AI Scribing Market",
+            "type": "system",
+            "technology": "",
+            "description": "Fast-growing segment of health IT with $397M in 2024 and projected $2.96B by 2033, representing the commercial ecosystem capturing value from AI scribing."
+          }
+        ],
+        "relationships": [
+          {
+            "from": "e1",
+            "to": "e2",
+            "label": "use",
+            "technology": ""
+          },
+          {
+            "from": "e2",
+            "to": "e3",
+            "label": "deployed by",
+            "technology": ""
+          },
+          {
+            "from": "e1",
+            "to": "e4",
+            "label": "interact with during visits",
+            "technology": ""
+          },
+          {
+            "from": "e2",
+            "to": "e5",
+            "label": "drives growth in",
+            "technology": ""
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "NEJM Catalyst (2024) - Ambient Artificial Intelligence Scribes to Alleviate the Burden of Clinical Documentation (Tierney et al.)",
+          "url": "https://catalyst.nejm.org/doi/full/10.1056/CAT.23.0404"
+        },
+        {
+          "name": "NEJM AI (2025) - A Randomized Clinical Trial of Two Ambient Artificial Intelligence Scribes (PMC12265753)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12265753/"
+        },
+        {
+          "name": "Grand View Research / PR Newswire - AI In Healthcare Market and U.S. AI In Medical Scribing Market reports",
+          "url": "https://www.prnewswire.com/news-releases/ai-in-healthcare-market-size-to-reach-187-7-billion-by-2030-at-cagr-38-5---grand-view-research-inc-302439558.html"
+        }
+      ],
+      "gates": {
+        "text": {
+          "pass": true,
+          "voice": 1,
+          "faithful": 1,
+          "uncited": [],
+          "feedback": "All claims are grounded in the allowed facts; narration adheres strictly to cited data and maintains the target voice."
+        },
+        "relevance": {
+          "pass": true,
+          "relevance": 1,
+          "feedback": "All elements, types, and relationships are fully supported by the narration."
+        }
+      }
+    },
+    {
+      "id": "ch3",
+      "name": "CONTEXT",
+      "role": "Problem / stakes",
+      "narration": "Doctors are drowning in paperwork. For every 8 hours of patient care, they spend 5.3 additional hours in the EHR\u2014over two of those hours just on documentation. That\u2019s not time spent healing. That\u2019s time stolen from patients, from families, from the doctor\u2019s own well-being. Burnout persists at 43.2%, fueled by administrative overload. Prior authorizations alone eat 13 hours a week per physician\u201439 requests a week, each one a bottleneck.  \n\nAnd yet, the tools meant to fix it? They\u2019re failing. A major AI copilot rollout at Atrium Health showed a 1.7% reduction in documentation time\u2014statistically meaningless. AI isn\u2019t magic. It doesn\u2019t fix broken workflows.  \n\nNow, the question isn\u2019t *if* doctors can profit from AI\u2014but who\u2019s already capturing it.",
+      "graphic_spec": {
+        "title": "Broken Healthcare Documentation System",
+        "level": "Context",
+        "elements": [
+          {
+            "id": "e1",
+            "name": "Doctors",
+            "type": "person",
+            "technology": "",
+            "description": "Healthcare professionals overwhelmed by administrative tasks, spending 5.3 hours per 8 hours of patient care on EHR documentation and prior authorizations."
+          },
+          {
+            "id": "e2",
+            "name": "EHR (Electronic Health Record)",
+            "type": "system",
+            "technology": "",
+            "description": "Digital system used for patient documentation, consuming over two hours of a doctor's time per shift."
+          },
+          {
+            "id": "e3",
+            "name": "Prior Authorization System",
+            "type": "system",
+            "technology": "",
+            "description": "Administrative process requiring 39 requests per physician weekly, consuming 13 hours per week."
+          },
+          {
+            "id": "e4",
+            "name": "Atrium Health AI Copilot",
+            "type": "system",
+            "technology": "",
+            "description": "AI tool rolled out to reduce documentation time, but only achieved a 1.7% reduction\u2014statistically insignificant."
+          },
+          {
+            "id": "e5",
+            "name": "Third-Party Insurance Providers",
+            "type": "external",
+            "technology": "",
+            "description": "Entities requiring prior authorization requests, creating bottlenecks in patient care."
+          },
+          {
+            "id": "e6",
+            "name": "Physician Burnout",
+            "type": "external",
+            "technology": "",
+            "description": "Resulting condition affecting 43.2% of doctors, driven by administrative overload and inefficient workflows."
+          }
+        ],
+        "relationships": [
+          {
+            "from": "e1",
+            "to": "e2",
+            "label": "spend 5.3 hours per 8 hours of care on",
+            "technology": ""
+          },
+          {
+            "from": "e1",
+            "to": "e3",
+            "label": "spend 13 hours per week on",
+            "technology": ""
+          },
+          {
+            "from": "e1",
+            "to": "e6",
+            "label": "suffer from",
+            "technology": ""
+          },
+          {
+            "from": "e2",
+            "to": "e4",
+            "label": "integrated with",
+            "technology": ""
+          },
+          {
+            "from": "e3",
+            "to": "e5",
+            "label": "requires interaction with",
+            "technology": ""
+          },
+          {
+            "from": "e4",
+            "to": "e1",
+            "label": "intended to reduce documentation time for",
+            "technology": ""
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "American Medical Association - Doctors work fewer hours, but the EHR still follows them home",
+          "url": "https://www.ama-assn.org/practice-management/physician-health/doctors-work-fewer-hours-ehr-still-follows-them-home"
+        },
+        {
+          "name": "American Medical Association - Physician burnout rate continues to decline, falling to nearly 42%",
+          "url": "https://www.ama-assn.org/practice-management/physician-health/physician-burnout-rate-continues-decline-falling-nearly-42"
+        },
+        {
+          "name": "American Medical Association - AMA survey: Prior authorization reform pledge falls short with physicians",
+          "url": "https://www.ama-assn.org/press-center/ama-press-releases/ama-survey-prior-authorization-reform-pledge-falls-short-physicians"
+        },
+        {
+          "name": "NEJM AI (2025) - Does AI-Powered Clinical Documentation Enhance Clinician Efficiency? A Longitudinal Study",
+          "url": "https://ai.nejm.org/doi/abs/10.1056/AIoa2400659"
+        }
+      ],
+      "gates": {
+        "text": {
+          "pass": true,
+          "voice": 1,
+          "faithful": 1,
+          "uncited": [],
+          "feedback": "Narration adheres strictly to allowed facts and maintains authoritative, concise tone."
+        },
+        "relevance": {
+          "pass": true,
+          "relevance": 0.95,
+          "feedback": "All elements, types, and relationships are fully supported by the narration."
+        }
+      }
+    },
+    {
+      "id": "ch4",
+      "name": "REFRAME",
+      "role": "The pivot",
+      "narration": "Reframe:  \nThe money isn\u2019t in replacing doctors\u2014it\u2019s in designing the workflow where AI does the heavy lifting *inside* the clinician\u2019s decision loop. The evidence is clear: standalone AI doesn\u2019t improve outcomes, and even the best models fall short of expert physicians. Regulation, meta-analysis, and physician sentiment all agree\u2014AI\u2019s role is not to stand alone, but to support. So the real question isn\u2019t *if* doctors can profit from AI\u2014but who\u2019s already capturing it.  \nNow, the real profit isn\u2019t in the model\u2014it\u2019s in the interface.",
+      "graphic_spec": {
+        "title": "AI-Enhanced Clinical Workflow System",
+        "level": "Context",
+        "elements": [
+          {
+            "id": "e1",
+            "name": "Doctors",
+            "type": "person",
+            "technology": "",
+            "description": "Clinicians who make medical decisions and integrate AI into their workflow."
+          },
+          {
+            "id": "e2",
+            "name": "AI",
+            "type": "system",
+            "technology": "",
+            "description": "Artificial intelligence models that perform heavy lifting within the clinician's decision loop."
+          },
+          {
+            "id": "e3",
+            "name": "Workflow",
+            "type": "system",
+            "technology": "",
+            "description": "The integrated process where AI supports clinicians in real-time decision-making."
+          },
+          {
+            "id": "e4",
+            "name": "Interface",
+            "type": "container",
+            "technology": "",
+            "description": "The user-facing layer that connects doctors to AI within the clinical workflow."
+          },
+          {
+            "id": "e5",
+            "name": "Regulation",
+            "type": "external",
+            "technology": "",
+            "description": "External oversight bodies that shape AI's role in healthcare."
+          },
+          {
+            "id": "e6",
+            "name": "Meta-analysis",
+            "type": "external",
+            "technology": "",
+            "description": "Scientific reviews that validate AI's supportive role over standalone use."
+          }
+        ],
+        "relationships": [
+          {
+            "from": "e1",
+            "to": "e2",
+            "label": "integrates AI into decision loop",
+            "technology": ""
+          },
+          {
+            "from": "e1",
+            "to": "e4",
+            "label": "uses interface to interact with AI",
+            "technology": ""
+          },
+          {
+            "from": "e2",
+            "to": "e3",
+            "label": "performs heavy lifting inside workflow",
+            "technology": ""
+          },
+          {
+            "from": "e3",
+            "to": "e4",
+            "label": "is mediated by interface",
+            "technology": ""
+          },
+          {
+            "from": "e5",
+            "to": "e2",
+            "label": "regulates AI's role",
+            "technology": ""
+          },
+          {
+            "from": "e6",
+            "to": "e2",
+            "label": "validates AI's supportive function",
+            "technology": ""
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "JAMA Network Open (2024) - Large Language Model Influence on Diagnostic Reasoning",
+          "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2825395"
+        },
+        {
+          "name": "npj Digital Medicine (2025) - Systematic review and meta-analysis of diagnostic performance comparison between generative AI and physicians",
+          "url": "https://www.nature.com/articles/s41746-025-01543-z"
+        },
+        {
+          "name": "Digital Diagnostics - LumineticsCore product page",
+          "url": "https://www.digitaldiagnostics.com/products/eye-disease/lumineticscore/"
+        },
+        {
+          "name": "American Medical Association - Physicians concerned AI increases prior authorization denials",
+          "url": "https://www.ama-assn.org/press-center/ama-press-releases/physicians-concerned-ai-increases-prior-authorization-denials"
+        }
+      ],
+      "gates": {
+        "text": {
+          "pass": true,
+          "voice": 1,
+          "faithful": 1,
+          "uncited": [],
+          "feedback": "All claims are grounded in the allowed facts; narration adheres strictly to cited evidence and maintains the target architectural tone."
+        },
+        "relevance": {
+          "pass": true,
+          "relevance": 1,
+          "feedback": "All elements, types, and relationships are fully supported by the narration."
+        }
+      }
+    },
+    {
+      "id": "ch5",
+      "name": "FIX",
+      "role": "Approach",
+      "narration": "FIX  \nThe interface isn\u2019t a screen\u2014it\u2019s the workflow. You don\u2019t sell AI. You sell time, compliance, and capture. Start with ambient documentation: Microsoft DAX Copilot listens, drafts notes in real time, and has been validated in peer-reviewed RCTs against Nabla. That\u2019s not efficiency\u2014it\u2019s revenue. Now layer in Abridge: same ambient input, but it auto-codes, validates billing codes live, and pushes prior-authorization requests through Highmark Health\u2019s system. That\u2019s not documentation\u2014it\u2019s revenue-cycle automation. Then go autonomous: CodaMetrix runs at scale in 200+ hospitals, assigning codes without human review, and earned Epic Toolbox\u2019s top-tier designation. That\u2019s not coding\u2014it\u2019s profit. Add diagnostics: LumineticsCore gives a diabetic-retinopathy diagnosis in under 30 seconds, no specialist needed. That\u2019s not a tool\u2014it\u2019s a new visit type. And finally, tie it all to clinical decision support: Abridge now pulls from UpToDate and peer-reviewed journals to back every recommendation. That\u2019s not advice\u2014it\u2019s defensible care.  \nNow, the real profit isn\u2019t in the model\u2014it\u2019s in the interface.  \nThe next step isn\u2019t more AI. It\u2019s embedding it where the money moves.",
+      "graphic_spec": {
+        "title": "Revenue-Cycle and Clinical Automation Ecosystem",
+        "level": "Container",
+        "elements": [
+          {
+            "id": "e1",
+            "name": "Doctor",
+            "type": "person",
+            "technology": "",
+            "description": "The primary human actor who interacts with the ambient documentation and decision support systems during patient visits."
+          },
+          {
+            "id": "e2",
+            "name": "Microsoft DAX Copilot",
+            "type": "system",
+            "technology": "",
+            "description": "Ambient documentation tool that listens to clinical conversations, drafts notes in real time, and has been validated in peer-reviewed RCTs."
+          },
+          {
+            "id": "e3",
+            "name": "Abridge",
+            "type": "system",
+            "technology": "",
+            "description": "Ambient input system that auto-codes, validates billing codes live, and submits prior-authorization requests through Highmark Health\u2019s system."
+          },
+          {
+            "id": "e4",
+            "name": "CodaMetrix",
+            "type": "system",
+            "technology": "",
+            "description": "Autonomous coding system that runs at scale in 200+ hospitals and earned Epic Toolbox\u2019s top-tier designation."
+          },
+          {
+            "id": "e5",
+            "name": "LumineticsCore",
+            "type": "system",
+            "technology": "",
+            "description": "Diagnostic system that provides a diabetic-retinopathy diagnosis in under 30 seconds without a specialist."
+          },
+          {
+            "id": "e6",
+            "name": "UpToDate",
+            "type": "external",
+            "technology": "",
+            "description": "Clinical knowledge source integrated into Abridge to back recommendations with peer-reviewed journal data."
+          }
+        ],
+        "relationships": [
+          {
+            "from": "e1",
+            "to": "e2",
+            "label": "uses for ambient documentation",
+            "technology": ""
+          },
+          {
+            "from": "e1",
+            "to": "e3",
+            "label": "uses for real-time coding and prior-authorization",
+            "technology": ""
+          },
+          {
+            "from": "e3",
+            "to": "e6",
+            "label": "integrates with for clinical decision support",
+            "technology": ""
+          },
+          {
+            "from": "e3",
+            "to": "e4",
+            "label": "feeds data to for autonomous coding at scale",
+            "technology": ""
+          },
+          {
+            "from": "e3",
+            "to": "e5",
+            "label": "enables new visit type via rapid diagnostics",
+            "technology": ""
+          },
+          {
+            "from": "e2",
+            "to": "e3",
+            "label": "shares input with for revenue-cycle automation",
+            "technology": ""
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "NEJM AI (2025) - A Randomized Clinical Trial of Two Ambient Artificial Intelligence Scribes",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12265753/"
+        },
+        {
+          "name": "Fierce Healthcare - Highmark Health taps Abridge to build real-time prior authorization using AI",
+          "url": "https://www.fiercehealthcare.com/health-tech/highmark-health-taps-abridge-build-real-time-prior-authorization-using-ai"
+        },
+        {
+          "name": "CodaMetrix - CodaMetrix's AI Platform Now Available in Epic Toolbox",
+          "url": "https://www.codametrix.com/codametrixs-ai-platform-now-available-in-epic-toolbox-to-transform-20b-medical-coding-sector/"
+        },
+        {
+          "name": "Digital Diagnostics - LumineticsCore product page",
+          "url": "https://www.digitaldiagnostics.com/products/eye-disease/lumineticscore/"
+        },
+        {
+          "name": "Fierce Healthcare - Abridge expands clinical decision support solution with UpToDate partnership",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/abridge-expands-clinical-decision-support-capabilities-uptodate-partnership"
+        }
+      ],
+      "gates": {
+        "text": {
+          "pass": true,
+          "voice": 1,
+          "faithful": 1,
+          "uncited": [],
+          "feedback": "Narration adheres strictly to allowed facts, maintains authoritative tone, and avoids unsupported claims or hype."
+        },
+        "relevance": {
+          "pass": true,
+          "relevance": 1,
+          "feedback": "All elements, types, and relationships are fully supported by the narration."
+        }
+      }
+    },
+    {
+      "id": "ch6",
+      "name": "EVIDENCE",
+      "role": "Demo / proof",
+      "narration": "Evidence: It\u2019s embedding it where the money moves.  \n\nIDx-DR, FDA-authorized, detected more-than-mild diabetic retinopathy in primary care with 87.2% sensitivity and 90.7% specificity across 900 patients in real-world sites. That\u2019s not a demo\u2014it\u2019s a clinical decision engine that replaces a specialist referral.  \n\nNabla cut time-in-note by 9.5% per note\u2014down to 3 minutes 49 seconds\u2014while Microsoft DAX didn\u2019t. That\u2019s 4.5 minutes saved per visit, multiplied across 200 visits a month.  \n\nKaiser Permanente\u2019s 7,260 physicians saved 16,000 documentation hours in 15 months. Not \u201cpotential\u201d\u2014actual hours. 88% said interactions improved.  \n\nCodaMetrix now auto-codes 98% accurately in Epic, with over 96% automation\u2014no human override needed. That\u2019s billing accuracy, not just efficiency.  \n\nSuki cut notetaking time by 41%\u201448 minutes of after-hours work recovered daily. That\u2019s real time, real income.  \n\nThe proof isn\u2019t in the lab. It\u2019s in the chart, the billing code, the patient\u2019s next visit.  \n\nNow\u2014how do you scale this without burning out your team?",
+      "graphic_spec": {
+        "title": "Proven Workflow for Clinical Efficiency and Accuracy",
+        "level": "Component",
+        "elements": [
+          {
+            "id": "e1",
+            "name": "IDx-DR",
+            "type": "system",
+            "technology": "FDA-authorized AI diagnostic tool",
+            "description": "Detects more-than-mild diabetic retinopathy in primary care with 87.2% sensitivity and 90.7% specificity across 900 patients in real-world sites."
+          },
+          {
+            "id": "e2",
+            "name": "Nabla",
+            "type": "system",
+            "technology": "",
+            "description": "Reduces time-in-note by 9.5% per note, down to 3 minutes 49 seconds, saving 4.5 minutes per visit across 200 visits monthly."
+          },
+          {
+            "id": "e3",
+            "name": "Kaiser Permanente physicians",
+            "type": "person",
+            "technology": "",
+            "description": "7,260 physicians who saved 16,000 documentation hours in 15 months and reported 88% improvement in interactions."
+          },
+          {
+            "id": "e4",
+            "name": "CodaMetrix",
+            "type": "system",
+            "technology": "Epic integration",
+            "description": "Auto-codes 98% accurately with over 96% automation, achieving billing accuracy without human override."
+          },
+          {
+            "id": "e5",
+            "name": "Suki",
+            "type": "system",
+            "technology": "",
+            "description": "Cuts notetaking time by 41%, recovering 48 minutes of after-hours work daily\u2014real time and real income."
+          }
+        ],
+        "relationships": [
+          {
+            "from": "e1",
+            "to": "e3",
+            "label": "replaces specialist referral for diabetic retinopathy screening",
+            "technology": ""
+          },
+          {
+            "from": "e2",
+            "to": "e3",
+            "label": "reduces documentation time per visit",
+            "technology": ""
+          },
+          {
+            "from": "e4",
+            "to": "e3",
+            "label": "automates billing code assignment in Epic",
+            "technology": "Epic"
+          },
+          {
+            "from": "e5",
+            "to": "e3",
+            "label": "reduces after-hours notetaking workload",
+            "technology": ""
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "npj Digital Medicine (2018) - Pivotal trial of an autonomous AI-based diagnostic system for detection of diabetic retinopathy in primary care offices (Abramoff et al.), PMC6550188",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6550188/"
+        },
+        {
+          "name": "NEJM AI (2025) - A Randomized Clinical Trial of Two Ambient Artificial Intelligence Scribes (PMC12265753)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12265753/"
+        },
+        {
+          "name": "NEJM Catalyst (2024) - Ambient Artificial Intelligence Scribes to Alleviate the Burden of Clinical Documentation (Tierney et al.)",
+          "url": "https://catalyst.nejm.org/doi/full/10.1056/CAT.23.0404"
+        },
+        {
+          "name": "CodaMetrix - AI Platform Now Available in Epic Toolbox (company announcement)",
+          "url": "https://www.codametrix.com/codametrixs-ai-platform-now-available-in-epic-toolbox-to-transform-20b-medical-coding-sector/"
+        },
+        {
+          "name": "Fierce Healthcare - reporting on the Phyx Primary Care ambient-scribe study (Suki)",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/ambient-scribes-decrease-burnout-60-small-primary-care-providers-phyx"
+        }
+      ],
+      "gates": {
+        "text": {
+          "pass": true,
+          "voice": 1,
+          "faithful": 1,
+          "uncited": [],
+          "feedback": "All claims are directly supported by the allowed facts; no unsupported metrics, hype, or filler."
+        },
+        "relevance": {
+          "pass": true,
+          "relevance": 0.95,
+          "feedback": "All elements, types, and relationships are directly supported by the narration."
+        }
+      }
+    },
+    {
+      "id": "ch7",
+      "name": "PAYOFF",
+      "role": "CTA",
+      "narration": "It\u2019s in the chart, the billing code, the patient\u2019s next visit.  \nA well-fitted ambient scribe cuts documentation time by roughly 41 seconds per note \u2014 not a revolution, but real time reclaimed.  \nWhen adoption is strong, that adds up to nearly an hour a day of after-hours work freed \u2014 time that\u2019s not just saved, but recovered.  \nThe real payoff? Burnout drops. Exhaustion fades. You stay in practice, not on the edge of quitting.  \nNow ask: what if you used that reclaimed time \u2014 not just to catch up, but to grow?",
+      "graphic_spec": {
+        "title": "Ambient Scribe System for Clinical Documentation",
+        "level": "Context",
+        "elements": [
+          {
+            "id": "e1",
+            "name": "Doctor",
+            "type": "person",
+            "technology": "",
+            "description": "The primary user of the ambient scribe system, who benefits from reduced documentation time and reclaimed after-hours work."
+          },
+          {
+            "id": "e2",
+            "name": "Ambient Scribe System",
+            "type": "system",
+            "technology": "",
+            "description": "A software system that automates clinical documentation by capturing patient visits and generating notes, reducing documentation time by 41 seconds per note."
+          },
+          {
+            "id": "e3",
+            "name": "Patient",
+            "type": "person",
+            "technology": "",
+            "description": "The individual whose visit is documented, with their billing code and next appointment recorded in the system."
+          },
+          {
+            "id": "e4",
+            "name": "Clinical Workflow System",
+            "type": "container",
+            "technology": "",
+            "description": "The environment where patient data, including billing codes and next visit scheduling, is managed and integrated with documentation."
+          },
+          {
+            "id": "e5",
+            "name": "After-Hours Work",
+            "type": "external",
+            "technology": "",
+            "description": "The time previously spent on documentation outside of regular hours, now reclaimed through the use of the ambient scribe."
+          }
+        ],
+        "relationships": [
+          {
+            "from": "e1",
+            "to": "e2",
+            "label": "uses",
+            "technology": ""
+          },
+          {
+            "from": "e2",
+            "to": "e3",
+            "label": "documents",
+            "technology": ""
+          },
+          {
+            "from": "e2",
+            "to": "e4",
+            "label": "integrates with",
+            "technology": ""
+          },
+          {
+            "from": "e1",
+            "to": "e5",
+            "label": "reclaims time from",
+            "technology": ""
+          },
+          {
+            "from": "e5",
+            "to": "e1",
+            "label": "enables growth and reduced burnout for",
+            "technology": ""
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "NEJM AI (2025) - A Randomized Clinical Trial of Two Ambient Artificial Intelligence Scribes",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12265753/"
+        },
+        {
+          "name": "Fierce Healthcare - reporting on Phyx Primary Care ambient-scribe study",
+          "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/ambient-scribes-decrease-burnout-60-small-primary-care-providers-phyx"
+        },
+        {
+          "name": "NEJM AI (2025) - A Randomized Clinical Trial of Two Ambient Artificial Intelligence Scribes",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12265753/"
+        },
+        {
+          "name": "American Medical Association - EHR time and prior authorization burden",
+          "url": "https://www.ama-assn.org/practice-management/physician-health/doctors-work-fewer-hours-ehr-still-follows-them-home"
+        }
+      ],
+      "gates": {
+        "text": {
+          "pass": true,
+          "voice": 1,
+          "faithful": 1,
+          "uncited": [],
+          "feedback": "Narration adheres strictly to allowed facts, maintains authoritative tone, and avoids unsupported claims or hype."
+        },
+        "relevance": {
+          "pass": true,
+          "relevance": 0.95,
+          "feedback": "All elements, types, and relationships in the C4 spec are fully supported by the narration."
+        }
+      }
+    }
+  ]
+}

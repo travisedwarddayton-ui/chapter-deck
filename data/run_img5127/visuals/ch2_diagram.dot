@@ -1,0 +1,17 @@
+digraph C4 {
+graph [bgcolor="#0B1020", rankdir=TB, nodesep=0.55, ranksep=0.85, pad=0.5, fontname="Helvetica"];
+labelloc="t"; label=<<font color="#E8EEF9" point-size="22"><b>AI in Software Development</b></font><br/><font color="#8595B5" point-size="11">C4 model &#183; Container level</font>>;
+node [shape=box, style="rounded,filled", fontname="Helvetica", margin="0.20,0.14"];
+edge [color="#5b6b8c", fontname="Helvetica", fontsize=11, fontcolor="#9fb0d0", penwidth=1.3, arrowsize=0.8];
+"e1" [label=<<font point-size="9" color="#cbd5e1">&#171;Person&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Developer</b></font><br/><font point-size="9" color="#aab6d0">A software developer who must<br/>have AI experience to be<br/>hired, capable of using AI<br/>tools to index and understand<br/>codebases.</font>>, fillcolor="#16335c", color="#5B8DEF", penwidth=1.7];
+"e2" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>AI Tools</b></font><br/><font point-size="9" color="#9fb0d0">[cloud-based AI tools]</font><br/><font point-size="9" color="#aab6d0">Tools that developers use to<br/>index code repositories,<br/>summarize code, and build<br/>understanding of application<br/>structure.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e3" [label=<<font point-size="9" color="#cbd5e1">&#171;Container&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Code Repository</b></font><br/><font point-size="9" color="#aab6d0">A repository of code,<br/>potentially spanning 5–10<br/>years, which serves as the<br/>source of truth for business<br/>operations and software<br/>behavior.</font>>, fillcolor="#14324d", color="#438DD5", penwidth=1.7];
+"e4" [label=<<font point-size="9" color="#cbd5e1">&#171;Component&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Code Index</b></font><br/><font point-size="9" color="#aab6d0">An indexed representation of<br/>code built by AI tools,<br/>enabling quick understanding<br/>and navigation of large<br/>codebases.</font>>, fillcolor="#122a40", color="#85BBF0", penwidth=1.7];
+"e5" [label=<<font point-size="9" color="#cbd5e1">&#171;Container&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Business Operations</b></font><br/><font point-size="9" color="#aab6d0">The underlying business<br/>processes that are documented<br/>and reflected in the codebase,<br/>which AI helps developers<br/>understand.</font>>, fillcolor="#14324d", color="#438DD5", penwidth=1.7];
+"e6" [label=<<font point-size="9" color="#cbd5e1">&#171;Component&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Pattern Matching Logic</b></font><br/><font point-size="9" color="#aab6d0">A task that remains<br/>irreplaceable in terms of<br/>human insight, though LLMs can<br/>generate it effectively.</font>>, fillcolor="#122a40", color="#85BBF0", penwidth=1.7];
+"e1" -> "e2" [label=<uses>];
+"e2" -> "e3" [label=<indexes>];
+"e2" -> "e4" [label=<creates>];
+"e3" -> "e5" [label=<documents>];
+"e1" -> "e6" [label=<relies on for complex logic>];
+}

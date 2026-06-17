@@ -1,0 +1,18 @@
+digraph C4 {
+graph [bgcolor="#0B1020", rankdir=TB, nodesep=0.55, ranksep=0.85, pad=0.5, fontname="Helvetica"];
+labelloc="t"; label=<<font color="#E8EEF9" point-size="22"><b>AI-Enhanced Clinical Workflow System</b></font><br/><font color="#8595B5" point-size="11">C4 model &#183; Context level</font>>;
+node [shape=box, style="rounded,filled", fontname="Helvetica", margin="0.20,0.14"];
+edge [color="#5b6b8c", fontname="Helvetica", fontsize=11, fontcolor="#9fb0d0", penwidth=1.3, arrowsize=0.8];
+"e1" [label=<<font point-size="9" color="#cbd5e1">&#171;Person&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Doctors</b></font><br/><font point-size="9" color="#aab6d0">Clinicians who make medical<br/>decisions and integrate AI<br/>into their workflow.</font>>, fillcolor="#16335c", color="#5B8DEF", penwidth=1.7];
+"e2" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>AI</b></font><br/><font point-size="9" color="#aab6d0">Artificial intelligence models<br/>that perform heavy lifting<br/>within the clinician's<br/>decision loop.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e3" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Workflow</b></font><br/><font point-size="9" color="#aab6d0">The integrated process where<br/>AI supports clinicians in<br/>real-time decision-making.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e4" [label=<<font point-size="9" color="#cbd5e1">&#171;Container&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Interface</b></font><br/><font point-size="9" color="#aab6d0">The user-facing layer that<br/>connects doctors to AI within<br/>the clinical workflow.</font>>, fillcolor="#14324d", color="#438DD5", penwidth=1.7];
+"e5" [label=<<font point-size="9" color="#cbd5e1">&#171;External System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Regulation</b></font><br/><font point-size="9" color="#aab6d0">External oversight bodies that<br/>shape AI's role in healthcare.</font>>, fillcolor="#262c3a", color="#8595B5", penwidth=1.7];
+"e6" [label=<<font point-size="9" color="#cbd5e1">&#171;External System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Meta-analysis</b></font><br/><font point-size="9" color="#aab6d0">Scientific reviews that<br/>validate AI's supportive role<br/>over standalone use.</font>>, fillcolor="#262c3a", color="#8595B5", penwidth=1.7];
+"e1" -> "e2" [label=<integrates AI into decision loop>];
+"e1" -> "e4" [label=<uses interface to interact with AI>];
+"e2" -> "e3" [label=<performs heavy lifting inside workflow>];
+"e3" -> "e4" [label=<is mediated by interface>];
+"e5" -> "e2" [label=<regulates AI's role>];
+"e6" -> "e2" [label=<validates AI's supportive function>];
+}

@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="1300" viewBox="0 0 1840 1300" font-family="'Segoe UI',Arial,sans-serif">
+<defs>
+<radialGradient id="bg" cx="50%" cy="-8%" r="90%"><stop offset="0%" stop-color="#15203a"/><stop offset="55%" stop-color="#0B1020"/><stop offset="100%" stop-color="#0B1020"/></radialGradient>
+<marker id="aMute" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8595B5"/></marker>
+<marker id="aCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22D3EE"/></marker>
+<marker id="aPink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FB7185"/></marker>
+<marker id="aGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34D399"/></marker>
+<marker id="aAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FBBF24"/></marker>
+</defs>
+<rect width="1840" height="1300" fill="url(#bg)"/>
+<text x="50" y="54" font-size="29" font-weight="700" fill="#E8EEF9">chapter-deck<tspan fill="#34D399">  ·</tspan><tspan fill="#8595B5" font-weight="500" font-size="21">  parent chapters × their child nodes</tspan></text>
+<text x="50" y="80" font-size="13.5" font-family="monospace" fill="#5C6A8C">7 parents (linked list) — each runs the same gated child skeleton, specialized per beat. example idea: “make money using AI in 2026 for doctors”.</text>
+<rect x="270" y="120" width="648" height="26" rx="8" fill="#22D3EE" fill-opacity="0.08" stroke="#22D3EE" stroke-opacity="0.3"/>
+<text x="282" y="138" font-size="12" font-family="monospace" fill="#22D3EE">PASS 1 · TEXT  (Qwen3-30B)</text>
+<rect x="935" y="120" width="455" height="26" rx="8" fill="#FB7185" fill-opacity="0.08" stroke="#FB7185" stroke-opacity="0.3"/>
+<text x="947" y="138" font-size="12" font-family="monospace" fill="#FB7185">PASS 2 · VISUAL  (FLUX)</text>
+<text x="1420" y="138" font-size="12" font-family="monospace" fill="#FBBF24">c6 TRANSITION → next parent (open-loop)</text>
+<text x="58" y="178" font-size="12" font-family="monospace" fill="#8595B5" letter-spacing="0.5">PARENT (chapter)</text>
+<text x="278" y="178" font-size="12" font-family="monospace" fill="#8595B5" letter-spacing="0.5">c1 GROUND</text>
+<text x="543" y="178" font-size="12" font-family="monospace" fill="#8595B5" letter-spacing="0.5">c2 DRAFT ¶</text>
+<text x="786" y="178" font-size="12" font-family="monospace" fill="#8595B5" letter-spacing="0.5">c3 GATE</text>
+<text x="943" y="178" font-size="12" font-family="monospace" fill="#8595B5" letter-spacing="0.5">c4 DERIVE GRAPHIC</text>
+<text x="1258" y="178" font-size="12" font-family="monospace" fill="#8595B5" letter-spacing="0.5">c5 GATE</text>
+<rect x="40" y="190" width="1760" height="144" rx="14" fill="#0f1730" fill-opacity="0.5"/>
+<rect x="50" y="200" width="200" height="122" rx="11" fill="#161F38" stroke="#5B8DEF" stroke-opacity="0.7"/>
+<rect x="50" y="200" width="6" height="122" rx="3" fill="#5B8DEF"/>
+<text x="72" y="264.0" font-size="18" font-weight="700" fill="#E8EEF9">① HOOK</text>
+<text x="72" y="286.0" font-size="12" font-family="monospace" fill="#5B8DEF">The Take</text>
+<rect x="270" y="200" width="250" height="122" rx="11" fill="#121A2E" stroke="#22D3EE" stroke-opacity="0.32"/>
+<text x="286" y="240" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="286" dy="0">one hard, surprising fact —</tspan><tspan x="286" dy="16">doctors + AI money, 2026</tspan><tspan x="286" dy="16">(cited, real)</tspan></text>
+<rect x="535" y="200" width="230" height="122" rx="11" fill="#121A2E" stroke="#22D3EE" stroke-opacity="0.32"/>
+<text x="551" y="240" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="551" dy="0">cold-open provocation;</tspan><tspan x="551" dy="16">stakes set — “most will</tspan><tspan x="551" dy="16">get this wrong”</tspan></text>
+<rect x="778" y="200" width="140" height="122" rx="11" fill="#10231c" stroke="#34D399" stroke-opacity="0.6"/>
+<text x="848.0" y="266.0" font-size="12" fill="#bff0d8" text-anchor="middle" font-weight="600"><tspan x="848.0" dy="0">VOICE +</tspan><tspan x="848.0" dy="16">FAITH  ⟲</tspan></text>
+<rect x="935" y="200" width="300" height="122" rx="11" fill="#1a1320" stroke="#FB7185" stroke-opacity="0.5"/>
+<text x="951" y="230" font-size="11.5" font-family="monospace" fill="#FB7185" letter-spacing="0.5">TENSION / STAKES</text>
+<text x="951" y="252" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="951" dy="0">one stark single-idea</tspan><tspan x="951" dy="16">visual (the sand / cliff)</tspan></text>
+<rect x="1250" y="200" width="140" height="122" rx="11" fill="#10231c" stroke="#34D399" stroke-opacity="0.6"/>
+<text x="1320.0" y="266.0" font-size="12" fill="#bff0d8" text-anchor="middle" font-weight="600"><tspan x="1320.0" dy="0">RELE-</tspan><tspan x="1320.0" dy="16">VANCE  ⟲</tspan></text>
+<rect x="1408" y="200" width="382" height="122" rx="11" fill="#16120a" stroke="#FBBF24" stroke-opacity="0.45"/>
+<text x="1424" y="270.0" font-size="12.5" fill="#f0d79a" text-anchor="start" font-weight="400"><tspan x="1424" dy="0">“but the real lever isn’t</tspan><tspan x="1424" dy="16">what you think” →</tspan></text>
+<path d="M520 272.0 L535 272.0" stroke="#22D3EE" stroke-width="2" fill="none" marker-end="url(#aCyan)"/>
+<path d="M765 272.0 L778 272.0" stroke="#22D3EE" stroke-width="2" fill="none" marker-end="url(#aCyan)"/>
+<path d="M918 272.0 L935 272.0" stroke="#8595B5" stroke-width="2" fill="none" marker-end="url(#aMute)"/>
+<path d="M1235 272.0 L1250 272.0" stroke="#FB7185" stroke-width="2" fill="none" marker-end="url(#aPink)"/>
+<path d="M1390 272.0 L1408 272.0" stroke="#FB7185" stroke-width="2" fill="none" marker-end="url(#aPink)"/>
+<path d="M798 322 C 725 340, 595 340, 575 322" fill="none" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#aMute)"/>
+<path d="M1270 322 C 1195 340, 995 340, 975 322" fill="none" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#aMute)"/>
+<path d="M1780 322 C 1810 362, 1810 312, 260 362" fill="none" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="2 5" marker-end="url(#aAmber)"/>
+<rect x="50" y="352" width="200" height="122" rx="11" fill="#161F38" stroke="#22D3EE" stroke-opacity="0.7"/>
+<rect x="50" y="352" width="6" height="122" rx="3" fill="#22D3EE"/>
+<text x="72" y="416.0" font-size="18" font-weight="700" fill="#E8EEF9">② THESIS</text>
+<text x="72" y="438.0" font-size="12" font-family="monospace" fill="#22D3EE">Core claim</text>
+<rect x="270" y="352" width="250" height="122" rx="11" fill="#121A2E" stroke="#22D3EE" stroke-opacity="0.32"/>
+<text x="286" y="392" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="286" dy="0">the one central concept</tspan><tspan x="286" dy="16">+ its definition</tspan></text>
+<rect x="535" y="352" width="230" height="122" rx="11" fill="#121A2E" stroke="#22D3EE" stroke-opacity="0.32"/>
+<text x="551" y="392" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="551" dy="0">state the single claim</tspan><tspan x="551" dy="16">plainly, and name it</tspan></text>
+<rect x="778" y="352" width="140" height="122" rx="11" fill="#10231c" stroke="#34D399" stroke-opacity="0.6"/>
+<text x="848.0" y="418.0" font-size="12" fill="#bff0d8" text-anchor="middle" font-weight="600"><tspan x="848.0" dy="0">VOICE +</tspan><tspan x="848.0" dy="16">FAITH  ⟲</tspan></text>
+<rect x="935" y="352" width="300" height="122" rx="11" fill="#1a1320" stroke="#FB7185" stroke-opacity="0.5"/>
+<text x="951" y="382" font-size="11.5" font-family="monospace" fill="#FB7185" letter-spacing="0.5">THE DEFINING MODEL</text>
+<text x="951" y="404" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="951" dy="0">the hero diagram — the</tspan><tspan x="951" dy="16">core model (centerpiece)</tspan></text>
+<rect x="1250" y="352" width="140" height="122" rx="11" fill="#10231c" stroke="#34D399" stroke-opacity="0.6"/>
+<text x="1320.0" y="418.0" font-size="12" fill="#bff0d8" text-anchor="middle" font-weight="600"><tspan x="1320.0" dy="0">RELE-</tspan><tspan x="1320.0" dy="16">VANCE  ⟲</tspan></text>
+<rect x="1408" y="352" width="382" height="122" rx="11" fill="#16120a" stroke="#FBBF24" stroke-opacity="0.45"/>
+<text x="1424" y="422.0" font-size="12.5" fill="#f0d79a" text-anchor="start" font-weight="400"><tspan x="1424" dy="0">“to see why it matters,</tspan><tspan x="1424" dy="16">look at what’s broken” →</tspan></text>
+<path d="M520 424.0 L535 424.0" stroke="#22D3EE" stroke-width="2" fill="none" marker-end="url(#aCyan)"/>
+<path d="M765 424.0 L778 424.0" stroke="#22D3EE" stroke-width="2" fill="none" marker-end="url(#aCyan)"/>
+<path d="M918 424.0 L935 424.0" stroke="#8595B5" stroke-width="2" fill="none" marker-end="url(#aMute)"/>
+<path d="M1235 424.0 L1250 424.0" stroke="#FB7185" stroke-width="2" fill="none" marker-end="url(#aPink)"/>
+<path d="M1390 424.0 L1408 424.0" stroke="#FB7185" stroke-width="2" fill="none" marker-end="url(#aPink)"/>
+<path d="M798 474 C 725 492, 595 492, 575 474" fill="none" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#aMute)"/>
+<path d="M1270 474 C 1195 492, 995 492, 975 474" fill="none" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#aMute)"/>
+<path d="M1780 474 C 1810 514, 1810 464, 260 514" fill="none" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="2 5" marker-end="url(#aAmber)"/>
+<rect x="40" y="494" width="1760" height="144" rx="14" fill="#0f1730" fill-opacity="0.5"/>
+<rect x="50" y="504" width="200" height="122" rx="11" fill="#161F38" stroke="#2DD4BF" stroke-opacity="0.7"/>
+<rect x="50" y="504" width="6" height="122" rx="3" fill="#2DD4BF"/>
+<text x="72" y="568.0" font-size="18" font-weight="700" fill="#E8EEF9">③ CONTEXT</text>
+<text x="72" y="590.0" font-size="12" font-family="monospace" fill="#2DD4BF">Problem / stakes</text>
+<rect x="270" y="504" width="250" height="122" rx="11" fill="#121A2E" stroke="#22D3EE" stroke-opacity="0.32"/>
+<text x="286" y="544" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="286" dy="0">research the current</tspan><tspan x="286" dy="16">failure mode (heaviest —</tspan><tspan x="286" dy="16">web + evidence)</tspan></text>
+<rect x="535" y="504" width="230" height="122" rx="11" fill="#121A2E" stroke="#22D3EE" stroke-opacity="0.32"/>
+<text x="551" y="544" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="551" dy="0">why it breaks today,</tspan><tspan x="551" dy="16">the mechanism</tspan></text>
+<rect x="778" y="504" width="140" height="122" rx="11" fill="#10231c" stroke="#34D399" stroke-opacity="0.6"/>
+<text x="848.0" y="570.0" font-size="12" fill="#bff0d8" text-anchor="middle" font-weight="600"><tspan x="848.0" dy="0">VOICE +</tspan><tspan x="848.0" dy="16">FAITH  ⟲</tspan></text>
+<rect x="935" y="504" width="300" height="122" rx="11" fill="#1a1320" stroke="#FB7185" stroke-opacity="0.5"/>
+<text x="951" y="534" font-size="11.5" font-family="monospace" fill="#FB7185" letter-spacing="0.5">FAILURE FLOW</text>
+<text x="951" y="556" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="951" dy="0">flow diagram of the</tspan><tspan x="951" dy="16">broken path</tspan></text>
+<rect x="1250" y="504" width="140" height="122" rx="11" fill="#10231c" stroke="#34D399" stroke-opacity="0.6"/>
+<text x="1320.0" y="570.0" font-size="12" fill="#bff0d8" text-anchor="middle" font-weight="600"><tspan x="1320.0" dy="0">RELE-</tspan><tspan x="1320.0" dy="16">VANCE  ⟲</tspan></text>
+<rect x="1408" y="504" width="382" height="122" rx="11" fill="#16120a" stroke="#FBBF24" stroke-opacity="0.45"/>
+<text x="1424" y="574.0" font-size="12.5" fill="#f0d79a" text-anchor="start" font-weight="400"><tspan x="1424" dy="0">“there’s a different</tspan><tspan x="1424" dy="16">way to see this” →</tspan></text>
+<path d="M520 576.0 L535 576.0" stroke="#22D3EE" stroke-width="2" fill="none" marker-end="url(#aCyan)"/>
+<path d="M765 576.0 L778 576.0" stroke="#22D3EE" stroke-width="2" fill="none" marker-end="url(#aCyan)"/>
+<path d="M918 576.0 L935 576.0" stroke="#8595B5" stroke-width="2" fill="none" marker-end="url(#aMute)"/>
+<path d="M1235 576.0 L1250 576.0" stroke="#FB7185" stroke-width="2" fill="none" marker-end="url(#aPink)"/>
+<path d="M1390 576.0 L1408 576.0" stroke="#FB7185" stroke-width="2" fill="none" marker-end="url(#aPink)"/>
+<path d="M798 626 C 725 644, 595 644, 575 626" fill="none" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#aMute)"/>
+<path d="M1270 626 C 1195 644, 995 644, 975 626" fill="none" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#aMute)"/>
+<path d="M1780 626 C 1810 666, 1810 616, 260 666" fill="none" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="2 5" marker-end="url(#aAmber)"/>
+<rect x="50" y="656" width="200" height="122" rx="11" fill="#161F38" stroke="#34D399" stroke-opacity="0.7"/>
+<rect x="50" y="656" width="6" height="122" rx="3" fill="#34D399"/>
+<text x="72" y="720.0" font-size="18" font-weight="700" fill="#E8EEF9">④ REFRAME</text>
+<text x="72" y="742.0" font-size="12" font-family="monospace" fill="#34D399">The pivot</text>
+<rect x="270" y="656" width="250" height="122" rx="11" fill="#121A2E" stroke="#22D3EE" stroke-opacity="0.32"/>
+<text x="286" y="696" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="286" dy="0">the contrasting mental</tspan><tspan x="286" dy="16">model (the insight)</tspan></text>
+<rect x="535" y="656" width="230" height="122" rx="11" fill="#121A2E" stroke="#22D3EE" stroke-opacity="0.32"/>
+<text x="551" y="696" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="551" dy="0">flip the frame — “machine</tspan><tspan x="551" dy="16">owns how, you own why”</tspan></text>
+<rect x="778" y="656" width="140" height="122" rx="11" fill="#10231c" stroke="#34D399" stroke-opacity="0.6"/>
+<text x="848.0" y="722.0" font-size="12" fill="#bff0d8" text-anchor="middle" font-weight="600"><tspan x="848.0" dy="0">VOICE +</tspan><tspan x="848.0" dy="16">FAITH  ⟲</tspan></text>
+<rect x="935" y="656" width="300" height="122" rx="11" fill="#1a1320" stroke="#FB7185" stroke-opacity="0.5"/>
+<text x="951" y="686" font-size="11.5" font-family="monospace" fill="#FB7185" letter-spacing="0.5">BEFORE → AFTER</text>
+<text x="951" y="708" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="951" dy="0">split / transform</tspan><tspan x="951" dy="16">contrast visual</tspan></text>
+<rect x="1250" y="656" width="140" height="122" rx="11" fill="#10231c" stroke="#34D399" stroke-opacity="0.6"/>
+<text x="1320.0" y="722.0" font-size="12" fill="#bff0d8" text-anchor="middle" font-weight="600"><tspan x="1320.0" dy="0">RELE-</tspan><tspan x="1320.0" dy="16">VANCE  ⟲</tspan></text>
+<rect x="1408" y="656" width="382" height="122" rx="11" fill="#16120a" stroke="#FBBF24" stroke-opacity="0.45"/>
+<text x="1424" y="726.0" font-size="12.5" fill="#f0d79a" text-anchor="start" font-weight="400"><tspan x="1424" dy="0">“so here’s the</tspan><tspan x="1424" dy="16">architecture” →</tspan></text>
+<path d="M520 728.0 L535 728.0" stroke="#22D3EE" stroke-width="2" fill="none" marker-end="url(#aCyan)"/>
+<path d="M765 728.0 L778 728.0" stroke="#22D3EE" stroke-width="2" fill="none" marker-end="url(#aCyan)"/>
+<path d="M918 728.0 L935 728.0" stroke="#8595B5" stroke-width="2" fill="none" marker-end="url(#aMute)"/>
+<path d="M1235 728.0 L1250 728.0" stroke="#FB7185" stroke-width="2" fill="none" marker-end="url(#aPink)"/>
+<path d="M1390 728.0 L1408 728.0" stroke="#FB7185" stroke-width="2" fill="none" marker-end="url(#aPink)"/>
+<path d="M798 778 C 725 796, 595 796, 575 778" fill="none" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#aMute)"/>
+<path d="M1270 778 C 1195 796, 995 796, 975 778" fill="none" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#aMute)"/>
+<path d="M1780 778 C 1810 818, 1810 768, 260 818" fill="none" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="2 5" marker-end="url(#aAmber)"/>
+<rect x="40" y="798" width="1760" height="144" rx="14" fill="#0f1730" fill-opacity="0.5"/>
+<rect x="50" y="808" width="200" height="122" rx="11" fill="#161F38" stroke="#FBBF24" stroke-opacity="0.7"/>
+<rect x="50" y="808" width="6" height="122" rx="3" fill="#FBBF24"/>
+<text x="72" y="872.0" font-size="18" font-weight="700" fill="#E8EEF9">⑤ FIX</text>
+<text x="72" y="894.0" font-size="12" font-family="monospace" fill="#FBBF24">Approach</text>
+<rect x="270" y="808" width="250" height="122" rx="11" fill="#121A2E" stroke="#22D3EE" stroke-opacity="0.32"/>
+<text x="286" y="848" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="286" dy="0">the actual architecture /</tspan><tspan x="286" dy="16">method (your system)</tspan></text>
+<rect x="535" y="808" width="230" height="122" rx="11" fill="#121A2E" stroke="#22D3EE" stroke-opacity="0.32"/>
+<text x="551" y="848" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="551" dy="0">lay out the solution</tspan><tspan x="551" dy="16">&amp; its components</tspan></text>
+<rect x="778" y="808" width="140" height="122" rx="11" fill="#10231c" stroke="#34D399" stroke-opacity="0.6"/>
+<text x="848.0" y="874.0" font-size="12" fill="#bff0d8" text-anchor="middle" font-weight="600"><tspan x="848.0" dy="0">VOICE +</tspan><tspan x="848.0" dy="16">FAITH  ⟲</tspan></text>
+<rect x="935" y="808" width="300" height="122" rx="11" fill="#1a1320" stroke="#FB7185" stroke-opacity="0.5"/>
+<text x="951" y="838" font-size="11.5" font-family="monospace" fill="#FB7185" letter-spacing="0.5">SYSTEM ARCHITECTURE</text>
+<text x="951" y="860" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="951" dy="0">the money shot — labeled</tspan><tspan x="951" dy="16">layered / graph diagram</tspan></text>
+<rect x="1250" y="808" width="140" height="122" rx="11" fill="#10231c" stroke="#34D399" stroke-opacity="0.6"/>
+<text x="1320.0" y="874.0" font-size="12" fill="#bff0d8" text-anchor="middle" font-weight="600"><tspan x="1320.0" dy="0">RELE-</tspan><tspan x="1320.0" dy="16">VANCE  ⟲</tspan></text>
+<rect x="1408" y="808" width="382" height="122" rx="11" fill="#16120a" stroke="#FBBF24" stroke-opacity="0.45"/>
+<text x="1424" y="878.0" font-size="12.5" fill="#f0d79a" text-anchor="start" font-weight="400"><tspan x="1424" dy="0">“does it work?</tspan><tspan x="1424" dy="16">here’s proof” →</tspan></text>
+<path d="M520 880.0 L535 880.0" stroke="#22D3EE" stroke-width="2" fill="none" marker-end="url(#aCyan)"/>
+<path d="M765 880.0 L778 880.0" stroke="#22D3EE" stroke-width="2" fill="none" marker-end="url(#aCyan)"/>
+<path d="M918 880.0 L935 880.0" stroke="#8595B5" stroke-width="2" fill="none" marker-end="url(#aMute)"/>
+<path d="M1235 880.0 L1250 880.0" stroke="#FB7185" stroke-width="2" fill="none" marker-end="url(#aPink)"/>
+<path d="M1390 880.0 L1408 880.0" stroke="#FB7185" stroke-width="2" fill="none" marker-end="url(#aPink)"/>
+<path d="M798 930 C 725 948, 595 948, 575 930" fill="none" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#aMute)"/>
+<path d="M1270 930 C 1195 948, 995 948, 975 930" fill="none" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#aMute)"/>
+<path d="M1780 930 C 1810 970, 1810 920, 260 970" fill="none" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="2 5" marker-end="url(#aAmber)"/>
+<rect x="50" y="960" width="200" height="122" rx="11" fill="#161F38" stroke="#FB7185" stroke-opacity="0.7"/>
+<rect x="50" y="960" width="6" height="122" rx="3" fill="#FB7185"/>
+<text x="72" y="1024.0" font-size="18" font-weight="700" fill="#E8EEF9">⑥ EVIDENCE</text>
+<text x="72" y="1046.0" font-size="12" font-family="monospace" fill="#FB7185">Demo / proof</text>
+<rect x="270" y="960" width="250" height="122" rx="11" fill="#121A2E" stroke="#22D3EE" stroke-opacity="0.32"/>
+<text x="286" y="1000" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="286" dy="0">a concrete example +</tspan><tspan x="286" dy="16">real numbers (Publix-</tspan><tspan x="286" dy="16">style case)</tspan></text>
+<rect x="535" y="960" width="230" height="122" rx="11" fill="#121A2E" stroke="#22D3EE" stroke-opacity="0.32"/>
+<text x="551" y="1000" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="551" dy="0">walk the example,</tspan><tspan x="551" dy="16">show it working</tspan></text>
+<rect x="778" y="960" width="140" height="122" rx="11" fill="#10231c" stroke="#34D399" stroke-opacity="0.6"/>
+<text x="848.0" y="1026.0" font-size="12" fill="#bff0d8" text-anchor="middle" font-weight="600"><tspan x="848.0" dy="0">VOICE +</tspan><tspan x="848.0" dy="16">FAITH  ⟲</tspan></text>
+<rect x="935" y="960" width="300" height="122" rx="11" fill="#1a1320" stroke="#FB7185" stroke-opacity="0.5"/>
+<text x="951" y="990" font-size="11.5" font-family="monospace" fill="#FB7185" letter-spacing="0.5">COMPARISON / PROOF</text>
+<text x="951" y="1012" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="951" dy="0">before/after or worked</tspan><tspan x="951" dy="16">walkthrough visual</tspan></text>
+<rect x="1250" y="960" width="140" height="122" rx="11" fill="#10231c" stroke="#34D399" stroke-opacity="0.6"/>
+<text x="1320.0" y="1026.0" font-size="12" fill="#bff0d8" text-anchor="middle" font-weight="600"><tspan x="1320.0" dy="0">RELE-</tspan><tspan x="1320.0" dy="16">VANCE  ⟲</tspan></text>
+<rect x="1408" y="960" width="382" height="122" rx="11" fill="#16120a" stroke="#FBBF24" stroke-opacity="0.45"/>
+<text x="1424" y="1030.0" font-size="12.5" fill="#f0d79a" text-anchor="start" font-weight="400"><tspan x="1424" dy="0">“here’s what to</tspan><tspan x="1424" dy="16">take away” →</tspan></text>
+<path d="M520 1032.0 L535 1032.0" stroke="#22D3EE" stroke-width="2" fill="none" marker-end="url(#aCyan)"/>
+<path d="M765 1032.0 L778 1032.0" stroke="#22D3EE" stroke-width="2" fill="none" marker-end="url(#aCyan)"/>
+<path d="M918 1032.0 L935 1032.0" stroke="#8595B5" stroke-width="2" fill="none" marker-end="url(#aMute)"/>
+<path d="M1235 1032.0 L1250 1032.0" stroke="#FB7185" stroke-width="2" fill="none" marker-end="url(#aPink)"/>
+<path d="M1390 1032.0 L1408 1032.0" stroke="#FB7185" stroke-width="2" fill="none" marker-end="url(#aPink)"/>
+<path d="M798 1082 C 725 1100, 595 1100, 575 1082" fill="none" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#aMute)"/>
+<path d="M1270 1082 C 1195 1100, 995 1100, 975 1082" fill="none" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#aMute)"/>
+<path d="M1780 1082 C 1810 1122, 1810 1072, 260 1122" fill="none" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="2 5" marker-end="url(#aAmber)"/>
+<rect x="40" y="1102" width="1760" height="144" rx="14" fill="#0f1730" fill-opacity="0.5"/>
+<rect x="50" y="1112" width="200" height="122" rx="11" fill="#161F38" stroke="#a78bfa" stroke-opacity="0.7"/>
+<rect x="50" y="1112" width="6" height="122" rx="3" fill="#a78bfa"/>
+<text x="72" y="1176.0" font-size="18" font-weight="700" fill="#E8EEF9">⑦ PAYOFF</text>
+<text x="72" y="1198.0" font-size="12" font-family="monospace" fill="#a78bfa">CTA</text>
+<rect x="270" y="1112" width="250" height="122" rx="11" fill="#121A2E" stroke="#22D3EE" stroke-opacity="0.32"/>
+<text x="286" y="1152" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="286" dy="0">distill the single</tspan><tspan x="286" dy="16">takeaway + subtle CTA</tspan></text>
+<rect x="535" y="1112" width="230" height="122" rx="11" fill="#121A2E" stroke="#22D3EE" stroke-opacity="0.32"/>
+<text x="551" y="1152" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="551" dy="0">recap the lesson — “build</tspan><tspan x="551" dy="16">systems people can trust”</tspan></text>
+<rect x="778" y="1112" width="140" height="122" rx="11" fill="#10231c" stroke="#34D399" stroke-opacity="0.6"/>
+<text x="848.0" y="1178.0" font-size="12" fill="#bff0d8" text-anchor="middle" font-weight="600"><tspan x="848.0" dy="0">VOICE +</tspan><tspan x="848.0" dy="16">FAITH  ⟲</tspan></text>
+<rect x="935" y="1112" width="300" height="122" rx="11" fill="#1a1320" stroke="#FB7185" stroke-opacity="0.5"/>
+<text x="951" y="1142" font-size="11.5" font-family="monospace" fill="#FB7185" letter-spacing="0.5">TAKEAWAY CARD</text>
+<text x="951" y="1164" font-size="12.5" fill="#dbe3f4" text-anchor="start" font-weight="400"><tspan x="951" dy="0">clean recap card</tspan><tspan x="951" dy="16">(echoes the hero shot)</tspan></text>
+<rect x="1250" y="1112" width="140" height="122" rx="11" fill="#10231c" stroke="#34D399" stroke-opacity="0.6"/>
+<text x="1320.0" y="1178.0" font-size="12" fill="#bff0d8" text-anchor="middle" font-weight="600"><tspan x="1320.0" dy="0">RELE-</tspan><tspan x="1320.0" dy="16">VANCE  ⟲</tspan></text>
+<rect x="1408" y="1112" width="382" height="122" rx="11" fill="#16120a" stroke="#FBBF24" stroke-opacity="0.45"/>
+<text x="1424" y="1182.0" font-size="12.5" fill="#f0d79a" text-anchor="start" font-weight="400"><tspan x="1424" dy="0">↺ close loop · outro</tspan></text>
+<path d="M520 1184.0 L535 1184.0" stroke="#22D3EE" stroke-width="2" fill="none" marker-end="url(#aCyan)"/>
+<path d="M765 1184.0 L778 1184.0" stroke="#22D3EE" stroke-width="2" fill="none" marker-end="url(#aCyan)"/>
+<path d="M918 1184.0 L935 1184.0" stroke="#8595B5" stroke-width="2" fill="none" marker-end="url(#aMute)"/>
+<path d="M1235 1184.0 L1250 1184.0" stroke="#FB7185" stroke-width="2" fill="none" marker-end="url(#aPink)"/>
+<path d="M1390 1184.0 L1408 1184.0" stroke="#FB7185" stroke-width="2" fill="none" marker-end="url(#aPink)"/>
+<path d="M798 1234 C 725 1252, 595 1252, 575 1234" fill="none" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#aMute)"/>
+<path d="M1270 1234 C 1195 1252, 995 1252, 975 1234" fill="none" stroke="#34D399" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#aMute)"/>
+<text x="50" y="1274" font-size="11" font-family="monospace" fill="#5C6A8C">chapter-deck/design/children.svg — suggested per-beat children. skeleton constant (c1–c7), content specialized. green ⟲ = fail-closed refine. amber = open-loop to next parent.</text>
+</svg>

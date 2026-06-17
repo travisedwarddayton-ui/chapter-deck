@@ -1,0 +1,18 @@
+digraph C4 {
+graph [bgcolor="#0B1020", rankdir=TB, nodesep=0.55, ranksep=0.85, pad=0.5, fontname="Helvetica"];
+labelloc="t"; label=<<font color="#E8EEF9" point-size="22"><b>Broken Healthcare Documentation System</b></font><br/><font color="#8595B5" point-size="11">C4 model &#183; Context level</font>>;
+node [shape=box, style="rounded,filled", fontname="Helvetica", margin="0.20,0.14"];
+edge [color="#5b6b8c", fontname="Helvetica", fontsize=11, fontcolor="#9fb0d0", penwidth=1.3, arrowsize=0.8];
+"e1" [label=<<font point-size="9" color="#cbd5e1">&#171;Person&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Doctors</b></font><br/><font point-size="9" color="#aab6d0">Healthcare professionals<br/>overwhelmed by administrative<br/>tasks, spending 5.3 hours per<br/>8 hours of patient care on EHR<br/>documentation and prior<br/>authorizations.</font>>, fillcolor="#16335c", color="#5B8DEF", penwidth=1.7];
+"e2" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>EHR (Electronic Health Record)</b></font><br/><font point-size="9" color="#aab6d0">Digital system used for<br/>patient documentation,<br/>consuming over two hours of a<br/>doctor's time per shift.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e3" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Prior Authorization System</b></font><br/><font point-size="9" color="#aab6d0">Administrative process<br/>requiring 39 requests per<br/>physician weekly, consuming 13<br/>hours per week.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e4" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Atrium Health AI Copilot</b></font><br/><font point-size="9" color="#aab6d0">AI tool rolled out to reduce<br/>documentation time, but only<br/>achieved a 1.7%<br/>reduction—statistically<br/>insignificant.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e5" [label=<<font point-size="9" color="#cbd5e1">&#171;External System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Third-Party Insurance Providers</b></font><br/><font point-size="9" color="#aab6d0">Entities requiring prior<br/>authorization requests,<br/>creating bottlenecks in<br/>patient care.</font>>, fillcolor="#262c3a", color="#8595B5", penwidth=1.7];
+"e6" [label=<<font point-size="9" color="#cbd5e1">&#171;External System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Physician Burnout</b></font><br/><font point-size="9" color="#aab6d0">Resulting condition affecting<br/>43.2% of doctors, driven by<br/>administrative overload and<br/>inefficient workflows.</font>>, fillcolor="#262c3a", color="#8595B5", penwidth=1.7];
+"e1" -> "e2" [label=<spend 5.3 hours per 8 hours of care on>];
+"e1" -> "e3" [label=<spend 13 hours per week on>];
+"e1" -> "e6" [label=<suffer from>];
+"e2" -> "e4" [label=<integrated with>];
+"e3" -> "e5" [label=<requires interaction with>];
+"e4" -> "e1" [label=<intended to reduce documentation time for>];
+}

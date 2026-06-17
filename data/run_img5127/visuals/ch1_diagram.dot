@@ -1,0 +1,15 @@
+digraph C4 {
+graph [bgcolor="#0B1020", rankdir=TB, nodesep=0.55, ranksep=0.85, pad=0.5, fontname="Helvetica"];
+labelloc="t"; label=<<font color="#E8EEF9" point-size="22"><b>AI as Paradigm Shift</b></font><br/><font color="#8595B5" point-size="11">C4 model &#183; Context level</font>>;
+node [shape=box, style="rounded,filled", fontname="Helvetica", margin="0.20,0.14"];
+edge [color="#5b6b8c", fontname="Helvetica", fontsize=11, fontcolor="#9fb0d0", penwidth=1.3, arrowsize=0.8];
+"e1" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Software Engineering and Architecture</b></font><br/><font point-size="9" color="#aab6d0">The domain where the paradigm<br/>shift of AI is having a<br/>significant impact, as<br/>described by the speaker's 15<br/>years of experience.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e2" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>AI</b></font><br/><font point-size="9" color="#aab6d0">A paradigm shift that changes<br/>the way people think about<br/>problem spaces across<br/>industries.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e3" [label=<<font point-size="9" color="#cbd5e1">&#171;Container&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Problem Space</b></font><br/><font point-size="9" color="#aab6d0">The domain or area of focus<br/>that is redefined by a<br/>paradigm shift.</font>>, fillcolor="#14324d", color="#438DD5", penwidth=1.7];
+"e4" [label=<<font point-size="9" color="#cbd5e1">&#171;Container&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Industries</b></font><br/><font point-size="9" color="#aab6d0">All sectors affected by the<br/>paradigm shift caused by AI.</font>>, fillcolor="#14324d", color="#438DD5", penwidth=1.7];
+"e5" [label=<<font point-size="9" color="#cbd5e1">&#171;Person&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Speaker</b></font><br/><font point-size="9" color="#aab6d0">The individual with a 15-year<br/>background in software<br/>engineering and architecture,<br/>expressing bias toward this<br/>domain.</font>>, fillcolor="#16335c", color="#5B8DEF", penwidth=1.7];
+"e2" -> "e1" [label=<impacts>];
+"e2" -> "e3" [label=<causes change in>];
+"e2" -> "e4" [label=<affects>];
+"e5" -> "e1" [label=<has bias in>];
+}

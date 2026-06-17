@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="768" viewBox="0 0 1344 768" font-family="Arial,sans-serif">
+<defs><radialGradient id="bg" cx="50%" cy="0%" r="100%"><stop offset="0%" stop-color="#15203a"/><stop offset="60%" stop-color="#0B1020"/><stop offset="100%" stop-color="#0B1020"/></radialGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FBBF24"/></marker></defs>
+<rect width="1344" height="768" fill="url(#bg)"/>
+<text x="70" y="100" font-size="36" font-weight="700" fill="#E8EEF9">Integrated Clinical Intelligence Architecture</text>
+<rect x="70" y="116" width="120" height="5" rx="2" fill="#FBBF24"/>
+<line x1="249.33333333333334" y1="310.0" x2="883.3333333333334" y2="542.0" stroke="#FBBF24" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="515.8333333333334" y="411.0" width="101.0" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="566.3333333333334" y="426.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">feeds into</text>
+<line x1="249.33333333333334" y1="310.0" x2="672.0" y2="310.0" stroke="#FBBF24" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="410.1666666666667" y="295.0" width="101.0" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="460.6666666666667" y="310.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">streams to</text>
+<line x1="672.0" y1="310.0" x2="1094.6666666666667" y2="310.0" stroke="#FBBF24" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="845.5833333333334" y="295.0" width="75.5" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="883.3333333333334" y="310.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">informs</text>
+<line x1="1094.6666666666667" y1="310.0" x2="460.66666666666663" y2="542.0" stroke="#FBBF24" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="744.1666666666667" y="411.0" width="67.0" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="777.6666666666667" y="426.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">powers</text>
+<line x1="460.66666666666663" y1="542.0" x2="883.3333333333334" y2="542.0" stroke="#FBBF24" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="600.25" y="527.0" width="143.5" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="672.0" y="542.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">integrates with</text>
+<rect x="70.0" y="232" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#FBBF24" stroke-opacity="0.65"/>
+<rect x="70.0" y="232" width="6" height="156" rx="3" fill="#FBBF24"/>
+<text x="94.0" y="272" font-size="21" font-weight="700" fill="#E8EEF9">Ambient Scribes (e.g.,</text>
+<text x="94.0" y="298" font-size="21" font-weight="700" fill="#E8EEF9">Microsoft DAX Copilot,…</text>
+<text x="94.0" y="332" font-size="15" fill="#aab6d0">Capture conversation in real time,</text>
+<text x="94.0" y="353" font-size="15" fill="#aab6d0">auto-draft notes into EHR without</text>
+<text x="94.0" y="374" font-size="15" fill="#aab6d0">interrupting workflow</text>
+<rect x="492.6666666666667" y="232" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#FBBF24" stroke-opacity="0.65"/>
+<rect x="492.6666666666667" y="232" width="6" height="156" rx="3" fill="#FBBF24"/>
+<text x="516.6666666666667" y="272" font-size="21" font-weight="700" fill="#E8EEF9">Revenue-Cycle Intelligence</text>
+<text x="516.6666666666667" y="306" font-size="15" fill="#aab6d0">Validates billing codes live, checks</text>
+<text x="516.6666666666667" y="327" font-size="15" fill="#aab6d0">prior authorization, links clinical</text>
+<text x="516.6666666666667" y="348" font-size="15" fill="#aab6d0">decisions to UpToDate and peer-reviewed</text>
+<text x="516.6666666666667" y="369" font-size="15" fill="#aab6d0">content</text>
+<rect x="915.3333333333334" y="232" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#FBBF24" stroke-opacity="0.65"/>
+<rect x="915.3333333333334" y="232" width="6" height="156" rx="3" fill="#FBBF24"/>
+<text x="939.3333333333334" y="272" font-size="21" font-weight="700" fill="#E8EEF9">CodaMetrix</text>
+<text x="939.3333333333334" y="306" font-size="15" fill="#aab6d0">Autonomously assigns codes at scale,</text>
+<text x="939.3333333333334" y="327" font-size="15" fill="#aab6d0">certified by Epic for production use</text>
+<text x="939.3333333333334" y="348" font-size="15" fill="#aab6d0">across 200+ hospitals</text>
+<rect x="281.3333333333333" y="464" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#FBBF24" stroke-opacity="0.65"/>
+<rect x="281.3333333333333" y="464" width="6" height="156" rx="3" fill="#FBBF24"/>
+<text x="305.3333333333333" y="504" font-size="21" font-weight="700" fill="#E8EEF9">LumineticsCore</text>
+<text x="305.3333333333333" y="538" font-size="15" fill="#aab6d0">Delivers diagnostic result in under 30</text>
+<text x="305.3333333333333" y="559" font-size="15" fill="#aab6d0">seconds, no specialist needed</text>
+<rect x="704.0" y="464" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#FBBF24" stroke-opacity="0.65"/>
+<rect x="704.0" y="464" width="6" height="156" rx="3" fill="#FBBF24"/>
+<text x="728.0" y="504" font-size="21" font-weight="700" fill="#E8EEF9">EHR (Electronic Health</text>
+<text x="728.0" y="530" font-size="21" font-weight="700" fill="#E8EEF9">Record)</text>
+<text x="728.0" y="564" font-size="15" fill="#aab6d0">Central system receiving auto-drafted</text>
+<text x="728.0" y="585" font-size="15" fill="#aab6d0">notes and integrated clinical data</text>
+<text x="70" y="730" font-size="17" fill="#8595B5" font-family="monospace">A unified architecture where ambient AI captures clinical dialogue, drives revenue-cycle accuracy, enables automated coding, accelerates diagnostics, and enriches the EHR—scaling precision, compliance, and revenue without disrupting care flow.</text>
+</svg>

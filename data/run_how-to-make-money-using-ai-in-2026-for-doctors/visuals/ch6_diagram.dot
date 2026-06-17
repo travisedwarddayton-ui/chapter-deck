@@ -1,0 +1,15 @@
+digraph C4 {
+graph [bgcolor="#0B1020", rankdir=TB, nodesep=0.55, ranksep=0.85, pad=0.5, fontname="Helvetica"];
+labelloc="t"; label=<<font color="#E8EEF9" point-size="22"><b>Proven Workflow for Clinical Efficiency and Accuracy</b></font><br/><font color="#8595B5" point-size="11">C4 model &#183; Component level</font>>;
+node [shape=box, style="rounded,filled", fontname="Helvetica", margin="0.20,0.14"];
+edge [color="#5b6b8c", fontname="Helvetica", fontsize=11, fontcolor="#9fb0d0", penwidth=1.3, arrowsize=0.8];
+"e1" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>IDx-DR</b></font><br/><font point-size="9" color="#9fb0d0">[FDA-authorized AI diagnostic tool]</font><br/><font point-size="9" color="#aab6d0">Detects more-than-mild<br/>diabetic retinopathy in<br/>primary care with 87.2%<br/>sensitivity and 90.7%<br/>specificity across 900<br/>patients in real-world sites.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e2" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Nabla</b></font><br/><font point-size="9" color="#aab6d0">Reduces time-in-note by 9.5%<br/>per note, down to 3 minutes 49<br/>seconds, saving 4.5 minutes<br/>per visit across 200 visits<br/>monthly.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e3" [label=<<font point-size="9" color="#cbd5e1">&#171;Person&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Kaiser Permanente physicians</b></font><br/><font point-size="9" color="#aab6d0">7,260 physicians who saved<br/>16,000 documentation hours in<br/>15 months and reported 88%<br/>improvement in interactions.</font>>, fillcolor="#16335c", color="#5B8DEF", penwidth=1.7];
+"e4" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>CodaMetrix</b></font><br/><font point-size="9" color="#9fb0d0">[Epic integration]</font><br/><font point-size="9" color="#aab6d0">Auto-codes 98% accurately with<br/>over 96% automation, achieving<br/>billing accuracy without human<br/>override.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e5" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Suki</b></font><br/><font point-size="9" color="#aab6d0">Cuts notetaking time by 41%,<br/>recovering 48 minutes of<br/>after-hours work daily—real<br/>time and real income.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e1" -> "e3" [label=<replaces specialist referral for diabetic retinopathy screening>];
+"e2" -> "e3" [label=<reduces documentation time per visit>];
+"e4" -> "e3" [label=<automates billing code assignment in Epic<br/><font point-size="9">[Epic]</font>>];
+"e5" -> "e3" [label=<reduces after-hours notetaking workload>];
+}

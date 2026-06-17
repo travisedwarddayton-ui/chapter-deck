@@ -1,0 +1,10 @@
+# generated heavy media — regenerable from code + data
+*.mp4
+*.MOV
+*.mov
+# python caches / envs
+__pycache__/
+*.pyc
+.venv/
+# keep: src/, design/, layout/, PLAN.md, README.md, and small run artifacts
+#       (transcript.md, deck.json, chapters.json, segments.json, evidence_*.json, diagram PNGs/SVGs, review.pdf)

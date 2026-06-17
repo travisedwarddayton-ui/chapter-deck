@@ -1,0 +1,16 @@
+digraph C4 {
+graph [bgcolor="#0B1020", rankdir=TB, nodesep=0.55, ranksep=0.85, pad=0.5, fontname="Helvetica"];
+labelloc="t"; label=<<font color="#E8EEF9" point-size="22"><b>AI and Product Ownership</b></font><br/><font color="#8595B5" point-size="11">C4 model &#183; Context level</font>>;
+node [shape=box, style="rounded,filled", fontname="Helvetica", margin="0.20,0.14"];
+edge [color="#5b6b8c", fontname="Helvetica", fontsize=11, fontcolor="#9fb0d0", penwidth=1.3, arrowsize=0.8];
+"e1" [label=<<font point-size="9" color="#cbd5e1">&#171;Person&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Product owner</b></font><br/><font point-size="9" color="#aab6d0">A role traditionally acting as<br/>the gateway between the<br/>software team and the<br/>business.</font>>, fillcolor="#16335c", color="#5B8DEF", penwidth=1.7];
+"e2" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Software team</b></font><br/><font point-size="9" color="#aab6d0">The group responsible for<br/>developing software.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e3" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Business</b></font><br/><font point-size="9" color="#aab6d0">The domain that defines<br/>requirements and goals for the<br/>product.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e4" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Agentic product owner</b></font><br/><font point-size="9" color="#aab6d0">A new form of product owner<br/>enabled by AI, functioning as<br/>an intermediary without human<br/>intervention.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e5" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Agent</b></font><br/><font point-size="9" color="#aab6d0">An AI-driven intermediary that<br/>replaces the traditional human<br/>product owner.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e1" -> "e2" [label=<acts as gateway to>];
+"e1" -> "e3" [label=<acts as gateway to>];
+"e4" -> "e2" [label=<replaces traditional gateway to>];
+"e4" -> "e3" [label=<replaces traditional gateway to>];
+"e5" -> "e4" [label=<enables>];
+}

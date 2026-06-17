@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="768" viewBox="0 0 1344 768" font-family="Arial,sans-serif">
+<defs><radialGradient id="bg" cx="50%" cy="0%" r="100%"><stop offset="0%" stop-color="#15203a"/><stop offset="60%" stop-color="#0B1020"/><stop offset="100%" stop-color="#0B1020"/></radialGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34D399"/></marker></defs>
+<rect width="1344" height="768" fill="url(#bg)"/>
+<text x="70" y="100" font-size="36" font-weight="700" fill="#E8EEF9">AI in Clinical Workflow: Augmentation vs. Replacement</text>
+<rect x="70" y="116" width="120" height="5" rx="2" fill="#34D399"/>
+<line x1="249.33333333333334" y1="310.0" x2="672.0" y2="310.0" stroke="#34D399" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="235.91666666666669" y="295.0" width="449.5" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="460.6666666666667" y="310.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">Contrast: Misguided approach vs. effective workflow</text>
+<line x1="672.0" y1="310.0" x2="1094.6666666666667" y2="310.0" stroke="#34D399" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="718.0833333333334" y="295.0" width="330.5" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="883.3333333333334" y="310.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">AI efficiency enables human oversight</text>
+<line x1="1094.6666666666667" y1="310.0" x2="460.66666666666663" y2="542.0" stroke="#34D399" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="531.6666666666667" y="411.0" width="492.0" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="777.6666666666667" y="426.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">Regulatory and clinical evidence demand clinician review</text>
+<line x1="460.66666666666663" y1="542.0" x2="883.3333333333334" y2="542.0" stroke="#34D399" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="443.0" y="527.0" width="458.0" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="672.0" y="542.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">Outcome: Enhanced focus on irreplaceable human roles</text>
+<rect x="70.0" y="232" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#34D399" stroke-opacity="0.65"/>
+<rect x="70.0" y="232" width="6" height="156" rx="3" fill="#34D399"/>
+<text x="94.0" y="272" font-size="21" font-weight="700" fill="#E8EEF9">Replacing Judgment with AI</text>
+<text x="94.0" y="306" font-size="15" fill="#aab6d0">The misconception: AI as a substitute for</text>
+<text x="94.0" y="327" font-size="15" fill="#aab6d0">human expertise.</text>
+<rect x="492.6666666666667" y="232" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#34D399" stroke-opacity="0.65"/>
+<rect x="492.6666666666667" y="232" width="6" height="156" rx="3" fill="#34D399"/>
+<text x="516.6666666666667" y="272" font-size="21" font-weight="700" fill="#E8EEF9">AI Handling Heavy Lifting</text>
+<text x="516.6666666666667" y="306" font-size="15" fill="#aab6d0">The reality: AI automates tasks you don’t</text>
+<text x="516.6666666666667" y="327" font-size="15" fill="#aab6d0">need to do yourself.</text>
+<rect x="915.3333333333334" y="232" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#34D399" stroke-opacity="0.65"/>
+<rect x="915.3333333333334" y="232" width="6" height="156" rx="3" fill="#34D399"/>
+<text x="939.3333333333334" y="272" font-size="21" font-weight="700" fill="#E8EEF9">Physician Oversight</text>
+<text x="939.3333333333334" y="298" font-size="21" font-weight="700" fill="#E8EEF9">Required</text>
+<text x="939.3333333333334" y="332" font-size="15" fill="#aab6d0">Data shows AI doesn’t outperform expert</text>
+<text x="939.3333333333334" y="353" font-size="15" fill="#aab6d0">physicians—human judgment remains</text>
+<text x="939.3333333333334" y="374" font-size="15" fill="#aab6d0">essential.</text>
+<rect x="281.3333333333333" y="464" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#34D399" stroke-opacity="0.65"/>
+<rect x="281.3333333333333" y="464" width="6" height="156" rx="3" fill="#34D399"/>
+<text x="305.3333333333333" y="504" font-size="21" font-weight="700" fill="#E8EEF9">LumineticsCore’s Clinical</text>
+<text x="305.3333333333333" y="530" font-size="21" font-weight="700" fill="#E8EEF9">Path</text>
+<text x="305.3333333333333" y="564" font-size="15" fill="#aab6d0">Even FDA-approved autonomous AI routes</text>
+<text x="305.3333333333333" y="585" font-size="15" fill="#aab6d0">positive/uncertain results to clinicians.</text>
+<rect x="704.0" y="464" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#34D399" stroke-opacity="0.65"/>
+<rect x="704.0" y="464" width="6" height="156" rx="3" fill="#34D399"/>
+<text x="728.0" y="504" font-size="21" font-weight="700" fill="#E8EEF9">Stepping Forward with</text>
+<text x="728.0" y="530" font-size="21" font-weight="700" fill="#E8EEF9">Clarity</text>
+<text x="728.0" y="564" font-size="15" fill="#aab6d0">Free time from AI enables focus on</text>
+<text x="728.0" y="585" font-size="15" fill="#aab6d0">high-value, human-only tasks.</text>
+<text x="70" y="730" font-size="17" fill="#8595B5" font-family="monospace">AI’s role is not replacement—but augmentation. The real edge is in designing workflows where AI handles the load, freeing clinicians to lead with insight and judgment.</text>
+</svg>

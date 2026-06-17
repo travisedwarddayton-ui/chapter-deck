@@ -1,0 +1,487 @@
+[
+  {
+    "start": 1.23,
+    "end": 6.23,
+    "text": "If you haven't noticed, AI is really a paradigm shift."
+  },
+  {
+    "start": 7.29,
+    "end": 10.73,
+    "text": "And let me explain a little bit about what that means."
+  },
+  {
+    "start": 12.21,
+    "end": 16.81,
+    "text": "A paradigm shift is anything that causes you"
+  },
+  {
+    "start": 16.81,
+    "end": 20.45,
+    "text": "to change the way you think about a certain problem space."
+  },
+  {
+    "start": 21.57,
+    "end": 24.81,
+    "text": "And it affects everyone across industries."
+  },
+  {
+    "start": 26.57,
+    "end": 29.17,
+    "text": "And my bias is in the software engineering"
+  },
+  {
+    "start": 29.17,
+    "end": 30.53,
+    "text": "and architecture space."
+  },
+  {
+    "start": 31.47,
+    "end": 35.48,
+    "text": "Because this is what I've been doing for 15 years."
+  },
+  {
+    "start": 35.48,
+    "end": 39.26,
+    "text": "Now often, developers get criticized for using AI."
+  },
+  {
+    "start": 40.88,
+    "end": 44.64,
+    "text": "But the way I see it, it's mandatory."
+  },
+  {
+    "start": 45.64,
+    "end": 47.28,
+    "text": "In fact, I won't hire anybody"
+  },
+  {
+    "start": 47.28,
+    "end": 49.9,
+    "text": "who doesn't have AI experience."
+  },
+  {
+    "start": 49.9,
+    "end": 53.68,
+    "text": "Not as a data scientist, I don't need those."
+  },
+  {
+    "start": 54.72,
+    "end": 61.16,
+    "text": "But in terms of your ability to execute"
+  },
+  {
+    "start": 61.56,
+    "end": 66.56,
+    "text": "and your ability to think outside the box with problems"
+  },
+  {
+    "start": 67.84,
+    "end": 70.96,
+    "text": "and your ability just to index"
+  },
+  {
+    "start": 70.96,
+    "end": 72.8,
+    "text": "the application that we're building."
+  },
+  {
+    "start": 75.36,
+    "end": 80.36,
+    "text": "If I give a developer a repo of code to index,"
+  },
+  {
+    "start": 82.12,
+    "end": 85.2,
+    "text": "back, say, five or 10 years ago,"
+  },
+  {
+    "start": 85.2,
+    "end": 89.52,
+    "text": "you would have to actually read all of it yourself."
+  },
+  {
+    "start": 89.52,
+    "end": 90.72,
+    "text": "You have to read all the files"
+  },
+  {
+    "start": 90.8,
+    "end": 93.72,
+    "text": "and sort of index it and build it in your brain."
+  },
+  {
+    "start": 93.72,
+    "end": 94.96,
+    "text": "So you could have an understanding."
+  },
+  {
+    "start": 94.96,
+    "end": 96.24,
+    "text": "This is what developers had to do"
+  },
+  {
+    "start": 96.24,
+    "end": 97.68,
+    "text": "every time they were hired."
+  },
+  {
+    "start": 97.68,
+    "end": 101.06,
+    "text": "It's a redocumentation, which was always old."
+  },
+  {
+    "start": 101.06,
+    "end": 103.8,
+    "text": "And you would have to read through the source code,"
+  },
+  {
+    "start": 103.8,
+    "end": 108.12,
+    "text": "which is painstaking."
+  },
+  {
+    "start": 108.12,
+    "end": 112.0,
+    "text": "So what AI can do is now you can just point"
+  },
+  {
+    "start": 112.0,
+    "end": 115.66,
+    "text": "your favorite tool, and for the cloud is what I use,"
+  },
+  {
+    "start": 115.66,
+    "end": 120.16,
+    "text": "at your repos and then build an index of all the code"
+  },
+  {
+    "start": 120.16,
+    "end": 121.36,
+    "text": "and then summarize it."
+  },
+  {
+    "start": 122.36,
+    "end": 126.28,
+    "text": "Well, now your code is the source of truth"
+  },
+  {
+    "start": 126.28,
+    "end": 130.96,
+    "text": "and your code is more than just software."
+  },
+  {
+    "start": 130.96,
+    "end": 133.88,
+    "text": "It's documentation of how your business"
+  },
+  {
+    "start": 133.88,
+    "end": 137.18,
+    "text": "fundamentally operates."
+  },
+  {
+    "start": 137.18,
+    "end": 142.18,
+    "text": "So I think AI is, say, a mandatory skill set."
+  },
+  {
+    "start": 145.41,
+    "end": 147.33,
+    "text": "And another characteristic, as I mentioned,"
+  },
+  {
+    "start": 147.33,
+    "end": 150.73,
+    "text": "is it has to branch across different industries,"
+  },
+  {
+    "start": 150.73,
+    "end": 151.77,
+    "text": "different segments."
+  },
+  {
+    "start": 152.77,
+    "end": 157.77,
+    "text": "And basically, if your grandma and your mom can use it"
+  },
+  {
+    "start": 157.85,
+    "end": 160.65,
+    "text": "and uses it on a frequent basis,"
+  },
+  {
+    "start": 161.73,
+    "end": 166.37,
+    "text": "then you know that it's a new kind of paradigm shift,"
+  },
+  {
+    "start": 166.37,
+    "end": 171.17,
+    "text": "new kind of way of thinking about things."
+  },
+  {
+    "start": 171.17,
+    "end": 175.73,
+    "text": "So I guess to all the backstabbers"
+  },
+  {
+    "start": 175.73,
+    "end": 180.73,
+    "text": "who want to diminish and make fun of people"
+  },
+  {
+    "start": 180.77,
+    "end": 185.77,
+    "text": "who want to use AI, then my advice would be"
+  },
+  {
+    "start": 187.21,
+    "end": 189.45,
+    "text": "that you're probably going to be left behind,"
+  },
+  {
+    "start": 190.53,
+    "end": 195.01,
+    "text": "crossing a road here, while everyone else accelerates"
+  },
+  {
+    "start": 195.01,
+    "end": 200.01,
+    "text": "because AI is definitely not going to replace the developer."
+  },
+  {
+    "start": 202.41,
+    "end": 206.25,
+    "text": "It will definitely replace the way the developer thinks"
+  },
+  {
+    "start": 206.25,
+    "end": 207.17,
+    "text": "about the problem."
+  },
+  {
+    "start": 208.29,
+    "end": 210.21,
+    "text": "The way you think about a problem,"
+  },
+  {
+    "start": 210.21,
+    "end": 212.29,
+    "text": "oftentimes sets the pretext"
+  },
+  {
+    "start": 212.29,
+    "end": 217.24,
+    "text": "for how you're actually going to solve it."
+  },
+  {
+    "start": 217.24,
+    "end": 222.24,
+    "text": "And with the plethora of AI tools available,"
+  },
+  {
+    "start": 223.76,
+    "end": 225.44,
+    "text": "you're just going to be able to execute"
+  },
+  {
+    "start": 225.44,
+    "end": 227.4,
+    "text": "a lot more with a lot less."
+  },
+  {
+    "start": 228.68,
+    "end": 230.82,
+    "text": "So your dev teams will be much smaller,"
+  },
+  {
+    "start": 231.84,
+    "end": 233.72,
+    "text": "but way more productive."
+  },
+  {
+    "start": 238.9,
+    "end": 240.66,
+    "text": "There are many tasks today"
+  },
+  {
+    "start": 240.66,
+    "end": 243.58,
+    "text": "which are going to be irreplaceable,"
+  },
+  {
+    "start": 244.22,
+    "end": 245.7,
+    "text": "like generating regular expressions"
+  },
+  {
+    "start": 245.7,
+    "end": 248.14,
+    "text": "or pattern matching logic."
+  },
+  {
+    "start": 248.14,
+    "end": 249.54,
+    "text": "Pattern matching logic is something"
+  },
+  {
+    "start": 249.54,
+    "end": 251.9,
+    "text": "that LLMs can just create."
+  },
+  {
+    "start": 251.9,
+    "end": 257.89,
+    "text": "Now, I would say a different angle on this"
+  },
+  {
+    "start": 257.89,
+    "end": 262.37,
+    "text": "is also the role of product owners."
+  },
+  {
+    "start": 262.37,
+    "end": 264.85,
+    "text": "Their life is significantly going to be impacted."
+  },
+  {
+    "start": 265.77,
+    "end": 268.25,
+    "text": "Product owners used to be the kind of gateway"
+  },
+  {
+    "start": 268.25,
+    "end": 273.25,
+    "text": "between the software team and the business."
+  },
+  {
+    "start": 273.69,
+    "end": 275.73,
+    "text": "So you needed kind of that intermediary."
+  },
+  {
+    "start": 276.77,
+    "end": 279.05,
+    "text": "Now the intermediary can just be an agent."
+  },
+  {
+    "start": 279.05,
+    "end": 285.49,
+    "text": "So now you have just an agentic product owner."
+  },
+  {
+    "start": 285.49,
+    "end": 288.25,
+    "text": "I would say that the role of data engineering,"
+  },
+  {
+    "start": 288.25,
+    "end": 293.25,
+    "text": "which is a MySpace, is going to significantly grow and shift."
+  },
+  {
+    "start": 295.65,
+    "end": 296.61,
+    "text": "I don't see the need"
+  },
+  {
+    "start": 296.61,
+    "end": 299.65,
+    "text": "for having a big data engineering team."
+  },
+  {
+    "start": 299.65,
+    "end": 301.05,
+    "text": "I don't see the need"
+  },
+  {
+    "start": 301.05,
+    "end": 303.13,
+    "text": "for having a whole lot of data engineers."
+  },
+  {
+    "start": 304.01,
+    "end": 305.57,
+    "text": "I think that you're going to have"
+  },
+  {
+    "start": 305.57,
+    "end": 310.05,
+    "text": "thousands of data engineers without jobs here pretty soon,"
+  },
+  {
+    "start": 310.05,
+    "end": 312.69,
+    "text": "just because large language models"
+  },
+  {
+    "start": 312.69,
+    "end": 317.29,
+    "text": "can simply do the work of data engineering."
+  },
+  {
+    "start": 320.01,
+    "end": 322.13,
+    "text": "Just as some background,"
+  },
+  {
+    "start": 322.13,
+    "end": 325.29,
+    "text": "even before Python was really big in the data science space,"
+  },
+  {
+    "start": 326.85,
+    "end": 331.45,
+    "text": "we used to actually have to develop our own data types,"
+  },
+  {
+    "start": 331.45,
+    "end": 335.65,
+    "text": "develop our own data frameworks"
+  },
+  {
+    "start": 335.65,
+    "end": 339.54,
+    "text": "for how you would do data engineering."
+  },
+  {
+    "start": 339.54,
+    "end": 343.86,
+    "text": "And that was just that itself was a painstaking process."
+  },
+  {
+    "start": 343.86,
+    "end": 348.86,
+    "text": "And then Python came out with your data libraries"
+  },
+  {
+    "start": 349.62,
+    "end": 351.62,
+    "text": "and data science libraries"
+  },
+  {
+    "start": 352.5,
+    "end": 357.1,
+    "text": "and data frames as an example, APIs."
+  },
+  {
+    "start": 358.1,
+    "end": 360.12,
+    "text": "We're all designed for,"
+  },
+  {
+    "start": 362.52,
+    "end": 365.32,
+    "text": "sorry, I like a nice look at the beach here,"
+  },
+  {
+    "start": 365.32,
+    "end": 367.56,
+    "text": "so a little bit distracted."
+  },
+  {
+    "start": 367.56,
+    "end": 368.4,
+    "text": "I guess so."
+  }
+]

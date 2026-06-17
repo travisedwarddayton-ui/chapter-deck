@@ -1,0 +1,16 @@
+digraph C4 {
+graph [bgcolor="#0B1020", rankdir=TB, nodesep=0.55, ranksep=0.85, pad=0.5, fontname="Helvetica"];
+labelloc="t"; label=<<font color="#E8EEF9" point-size="22"><b>AI Disrupting Data Engineering</b></font><br/><font color="#8595B5" point-size="11">C4 model &#183; Container level</font>>;
+node [shape=box, style="rounded,filled", fontname="Helvetica", margin="0.20,0.14"];
+edge [color="#5b6b8c", fontname="Helvetica", fontsize=11, fontcolor="#9fb0d0", penwidth=1.3, arrowsize=0.8];
+"e1" [label=<<font point-size="9" color="#cbd5e1">&#171;Person&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>data engineering role</b></font><br/><font point-size="9" color="#aab6d0">The role of data engineering,<br/>which is currently seen as a<br/>MySpace, is expected to grow<br/>and shift significantly.</font>>, fillcolor="#16335c", color="#5B8DEF", penwidth=1.7];
+"e2" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>large language models</b></font><br/><font point-size="9" color="#aab6d0">Large language models are<br/>expected to perform the work<br/>traditionally done by data<br/>engineers.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e3" [label=<<font point-size="9" color="#cbd5e1">&#171;Person&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>data engineers</b></font><br/><font point-size="9" color="#aab6d0">There will be thousands of<br/>data engineers without jobs<br/>due to AI automation.</font>>, fillcolor="#16335c", color="#5B8DEF", penwidth=1.7];
+"e4" [label=<<font point-size="9" color="#cbd5e1">&#171;Component&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>data frameworks</b></font><br/><font point-size="9" color="#aab6d0">Previously, custom data<br/>frameworks had to be developed<br/>manually for data engineering.</font>>, fillcolor="#122a40", color="#85BBF0", penwidth=1.7];
+"e5" [label=<<font point-size="9" color="#cbd5e1">&#171;Component&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>data types</b></font><br/><font point-size="9" color="#aab6d0">Custom data types were also<br/>developed manually before<br/>modern tools.</font>>, fillcolor="#122a40", color="#85BBF0", penwidth=1.7];
+"e1" -> "e2" [label=<will be replaced by>];
+"e3" -> "e2" [label=<will become redundant due to>];
+"e4" -> "e5" [label=<were part of>];
+"e1" -> "e4" [label=<involves development of>];
+"e1" -> "e5" [label=<involves development of>];
+}

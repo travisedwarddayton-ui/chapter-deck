@@ -1,0 +1,16 @@
+digraph C4 {
+graph [bgcolor="#0B1020", rankdir=TB, nodesep=0.55, ranksep=0.85, pad=0.5, fontname="Helvetica"];
+labelloc="t"; label=<<font color="#E8EEF9" point-size="22"><b>AI in Medical Diagnosis by 2026</b></font><br/><font color="#8595B5" point-size="11">C4 model &#183; Context level</font>>;
+node [shape=box, style="rounded,filled", fontname="Helvetica", margin="0.20,0.14"];
+edge [color="#5b6b8c", fontname="Helvetica", fontsize=11, fontcolor="#9fb0d0", penwidth=1.3, arrowsize=0.8];
+"e1" [label=<<font point-size="9" color="#cbd5e1">&#171;Person&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Doctors</b></font><br/><font point-size="9" color="#aab6d0">Physicians using standard<br/>diagnostic tools, with 74%<br/>accuracy in diagnosis.</font>>, fillcolor="#16335c", color="#5B8DEF", penwidth=1.7];
+"e2" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>AI-powered medical devices</b></font><br/><font point-size="9" color="#aab6d0">Over a thousand FDA-cleared AI<br/>systems, including one that<br/>diagnoses without human review<br/>of images.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e3" [label=<<font point-size="9" color="#cbd5e1">&#171;Person&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Patients</b></font><br/><font point-size="9" color="#aab6d0">Individuals receiving<br/>diagnoses from AI systems,<br/>affected by diagnostic<br/>accuracy and system use.</font>>, fillcolor="#16335c", color="#5B8DEF", penwidth=1.7];
+"e4" [label=<<font point-size="9" color="#cbd5e1">&#171;External System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>FDA</b></font><br/><font point-size="9" color="#aab6d0">Regulatory body that has<br/>cleared over a thousand AI-<br/>powered medical devices.</font>>, fillcolor="#262c3a", color="#8595B5", penwidth=1.7];
+"e5" [label=<<font point-size="9" color="#cbd5e1">&#171;Container&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>AI diagnostic system</b></font><br/><font point-size="9" color="#aab6d0">A specific AI system that<br/>makes diagnoses without any<br/>doctor reviewing the image.</font>>, fillcolor="#14324d", color="#438DD5", penwidth=1.7];
+"e1" -> "e2" [label=<use>];
+"e2" -> "e3" [label=<diagnose>];
+"e4" -> "e2" [label=<regulates>];
+"e5" -> "e3" [label=<diagnoses>];
+"e1" -> "e5" [label=<are challenged by>];
+}

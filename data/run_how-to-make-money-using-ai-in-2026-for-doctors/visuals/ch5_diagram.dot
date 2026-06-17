@@ -1,0 +1,18 @@
+digraph C4 {
+graph [bgcolor="#0B1020", rankdir=TB, nodesep=0.55, ranksep=0.85, pad=0.5, fontname="Helvetica"];
+labelloc="t"; label=<<font color="#E8EEF9" point-size="22"><b>Revenue-Cycle and Clinical Automation Ecosystem</b></font><br/><font color="#8595B5" point-size="11">C4 model &#183; Container level</font>>;
+node [shape=box, style="rounded,filled", fontname="Helvetica", margin="0.20,0.14"];
+edge [color="#5b6b8c", fontname="Helvetica", fontsize=11, fontcolor="#9fb0d0", penwidth=1.3, arrowsize=0.8];
+"e1" [label=<<font point-size="9" color="#cbd5e1">&#171;Person&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Doctor</b></font><br/><font point-size="9" color="#aab6d0">The primary human actor who<br/>interacts with the ambient<br/>documentation and decision<br/>support systems during patient<br/>visits.</font>>, fillcolor="#16335c", color="#5B8DEF", penwidth=1.7];
+"e2" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Microsoft DAX Copilot</b></font><br/><font point-size="9" color="#aab6d0">Ambient documentation tool<br/>that listens to clinical<br/>conversations, drafts notes in<br/>real time, and has been<br/>validated in peer-reviewed<br/>RCTs.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e3" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Abridge</b></font><br/><font point-size="9" color="#aab6d0">Ambient input system that<br/>auto-codes, validates billing<br/>codes live, and submits prior-<br/>authorization requests through<br/>Highmark Health’s system.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e4" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>CodaMetrix</b></font><br/><font point-size="9" color="#aab6d0">Autonomous coding system that<br/>runs at scale in 200+<br/>hospitals and earned Epic<br/>Toolbox’s top-tier<br/>designation.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e5" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>LumineticsCore</b></font><br/><font point-size="9" color="#aab6d0">Diagnostic system that<br/>provides a diabetic-<br/>retinopathy diagnosis in under<br/>30 seconds without a<br/>specialist.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e6" [label=<<font point-size="9" color="#cbd5e1">&#171;External System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>UpToDate</b></font><br/><font point-size="9" color="#aab6d0">Clinical knowledge source<br/>integrated into Abridge to<br/>back recommendations with<br/>peer-reviewed journal data.</font>>, fillcolor="#262c3a", color="#8595B5", penwidth=1.7];
+"e1" -> "e2" [label=<uses for ambient documentation>];
+"e1" -> "e3" [label=<uses for real-time coding and prior-authorization>];
+"e3" -> "e6" [label=<integrates with for clinical decision support>];
+"e3" -> "e4" [label=<feeds data to for autonomous coding at scale>];
+"e3" -> "e5" [label=<enables new visit type via rapid diagnostics>];
+"e2" -> "e3" [label=<shares input with for revenue-cycle automation>];
+}

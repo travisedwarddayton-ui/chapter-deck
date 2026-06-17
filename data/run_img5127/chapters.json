@@ -1,0 +1,343 @@
+[
+  {
+    "title": "AI as Paradigm Shift",
+    "start": 1.23,
+    "end": 35.48,
+    "text": "If you haven't noticed, AI is really a paradigm shift. And let me explain a little bit about what that means. A paradigm shift is anything that causes you to change the way you think about a certain problem space. And it affects everyone across industries. And my bias is in the software engineering and architecture space. Because this is what I've been doing for 15 years.",
+    "id": "ch1",
+    "spec": {
+      "title": "AI as Paradigm Shift",
+      "level": "Context",
+      "elements": [
+        {
+          "id": "e1",
+          "name": "Software Engineering and Architecture",
+          "type": "system",
+          "technology": "",
+          "description": "The domain where the paradigm shift of AI is having a significant impact, as described by the speaker's 15 years of experience."
+        },
+        {
+          "id": "e2",
+          "name": "AI",
+          "type": "system",
+          "technology": "",
+          "description": "A paradigm shift that changes the way people think about problem spaces across industries."
+        },
+        {
+          "id": "e3",
+          "name": "Problem Space",
+          "type": "container",
+          "technology": "",
+          "description": "The domain or area of focus that is redefined by a paradigm shift."
+        },
+        {
+          "id": "e4",
+          "name": "Industries",
+          "type": "container",
+          "technology": "",
+          "description": "All sectors affected by the paradigm shift caused by AI."
+        },
+        {
+          "id": "e5",
+          "name": "Speaker",
+          "type": "person",
+          "technology": "",
+          "description": "The individual with a 15-year background in software engineering and architecture, expressing bias toward this domain."
+        }
+      ],
+      "relationships": [
+        {
+          "from": "e2",
+          "to": "e1",
+          "label": "impacts",
+          "technology": ""
+        },
+        {
+          "from": "e2",
+          "to": "e3",
+          "label": "causes change in",
+          "technology": ""
+        },
+        {
+          "from": "e2",
+          "to": "e4",
+          "label": "affects",
+          "technology": ""
+        },
+        {
+          "from": "e5",
+          "to": "e1",
+          "label": "has bias in",
+          "technology": ""
+        }
+      ],
+      "_relevance": {
+        "pass": true,
+        "relevance": 0.95,
+        "feedback": "All elements and relationships are grounded in the narration."
+      }
+    }
+  },
+  {
+    "title": "AI in Software Development",
+    "start": 35.48,
+    "end": 251.9,
+    "text": "Now often, developers get criticized for using AI. But the way I see it, it's mandatory. In fact, I won't hire anybody who doesn't have AI experience. Not as a data scientist, I don't need those. But in terms of your ability to execute and your ability to think outside the box with problems and your ability just to index the application that we're building. If I give a developer a repo of code to index, back, say, five or 10 years ago, you would have to actually read all of it yourself. You have to read all the files and sort of index it and build it in your brain. So you could have an understanding. This is what developers had to do every time they were hired. It's a redocumentation, which was always old. And you would have to read through the source code, which is painstaking. So what AI can do is now you can just point your favorite tool, and for the cloud is what I use, at your repos and then build an index of all the code and then summarize it. Well, now your code is the source of truth and your code is more than just software. It's documentation of how your business fundamentally operates. So I think AI is, say, a mandatory skill set. And another characteristic, as I mentioned, is it has to branch across different industries, different segments. And basically, if your grandma and your mom can use it and uses it on a frequent basis, then you know that it's a new kind of paradigm shift, new kind of way of thinking about things. So I guess to all the backstabbers who want to diminish and make fun of people who want to use AI, then my advice would be that you're probably going to be left behind, crossing a road here, while everyone else accelerates because AI is definitely not going to replace the developer. It will definitely replace the way the developer thinks about the problem. The way you think about a problem, oftentimes sets the pretext for how you're actually going to solve it. And with the plethora of AI tools available, you're just going to be able to execute a lot more with a lot less. So your dev teams will be much smaller, but way more productive. There are many tasks today which are going to be irreplaceable, like generating regular expressions or pattern matching logic. Pattern matching logic is something that LLMs can just create.",
+    "id": "ch2",
+    "spec": {
+      "title": "AI in Software Development",
+      "level": "Container",
+      "elements": [
+        {
+          "id": "e1",
+          "name": "Developer",
+          "type": "person",
+          "technology": "",
+          "description": "A software developer who must have AI experience to be hired, capable of using AI tools to index and understand codebases."
+        },
+        {
+          "id": "e2",
+          "name": "AI Tools",
+          "type": "system",
+          "technology": "cloud-based AI tools",
+          "description": "Tools that developers use to index code repositories, summarize code, and build understanding of application structure."
+        },
+        {
+          "id": "e3",
+          "name": "Code Repository",
+          "type": "container",
+          "technology": "",
+          "description": "A repository of code, potentially spanning 5\u201310 years, which serves as the source of truth for business operations and software behavior."
+        },
+        {
+          "id": "e4",
+          "name": "Code Index",
+          "type": "component",
+          "technology": "",
+          "description": "An indexed representation of code built by AI tools, enabling quick understanding and navigation of large codebases."
+        },
+        {
+          "id": "e5",
+          "name": "Business Operations",
+          "type": "container",
+          "technology": "",
+          "description": "The underlying business processes that are documented and reflected in the codebase, which AI helps developers understand."
+        },
+        {
+          "id": "e6",
+          "name": "Pattern Matching Logic",
+          "type": "component",
+          "technology": "",
+          "description": "A task that remains irreplaceable in terms of human insight, though LLMs can generate it effectively."
+        }
+      ],
+      "relationships": [
+        {
+          "from": "e1",
+          "to": "e2",
+          "label": "uses",
+          "technology": ""
+        },
+        {
+          "from": "e2",
+          "to": "e3",
+          "label": "indexes",
+          "technology": ""
+        },
+        {
+          "from": "e2",
+          "to": "e4",
+          "label": "creates",
+          "technology": ""
+        },
+        {
+          "from": "e3",
+          "to": "e5",
+          "label": "documents",
+          "technology": ""
+        },
+        {
+          "from": "e1",
+          "to": "e6",
+          "label": "relies on for complex logic",
+          "technology": ""
+        }
+      ],
+      "_relevance": {
+        "pass": true,
+        "relevance": 0.95,
+        "feedback": "All elements and relationships in the C4 spec are fully supported by the narration."
+      }
+    }
+  },
+  {
+    "title": "AI and Product Ownership",
+    "start": 251.9,
+    "end": 285.49,
+    "text": "Now, I would say a different angle on this is also the role of product owners. Their life is significantly going to be impacted. Product owners used to be the kind of gateway between the software team and the business. So you needed kind of that intermediary. Now the intermediary can just be an agent. So now you have just an agentic product owner.",
+    "id": "ch3",
+    "spec": {
+      "title": "AI and Product Ownership",
+      "level": "Context",
+      "elements": [
+        {
+          "id": "e1",
+          "name": "Product owner",
+          "type": "person",
+          "technology": "",
+          "description": "A role traditionally acting as the gateway between the software team and the business."
+        },
+        {
+          "id": "e2",
+          "name": "Software team",
+          "type": "system",
+          "technology": "",
+          "description": "The group responsible for developing software."
+        },
+        {
+          "id": "e3",
+          "name": "Business",
+          "type": "system",
+          "technology": "",
+          "description": "The domain that defines requirements and goals for the product."
+        },
+        {
+          "id": "e4",
+          "name": "Agentic product owner",
+          "type": "system",
+          "technology": "",
+          "description": "A new form of product owner enabled by AI, functioning as an intermediary without human intervention."
+        },
+        {
+          "id": "e5",
+          "name": "Agent",
+          "type": "system",
+          "technology": "",
+          "description": "An AI-driven intermediary that replaces the traditional human product owner."
+        }
+      ],
+      "relationships": [
+        {
+          "from": "e1",
+          "to": "e2",
+          "label": "acts as gateway to",
+          "technology": ""
+        },
+        {
+          "from": "e1",
+          "to": "e3",
+          "label": "acts as gateway to",
+          "technology": ""
+        },
+        {
+          "from": "e4",
+          "to": "e2",
+          "label": "replaces traditional gateway to",
+          "technology": ""
+        },
+        {
+          "from": "e4",
+          "to": "e3",
+          "label": "replaces traditional gateway to",
+          "technology": ""
+        },
+        {
+          "from": "e5",
+          "to": "e4",
+          "label": "enables",
+          "technology": ""
+        }
+      ],
+      "_relevance": {
+        "pass": true,
+        "relevance": 0.95,
+        "feedback": "All elements and relationships are grounded in the narration."
+      }
+    }
+  },
+  {
+    "title": "AI Disrupting Data Engineering",
+    "start": 285.49,
+    "end": 368.4,
+    "text": "I would say that the role of data engineering, which is a MySpace, is going to significantly grow and shift. I don't see the need for having a big data engineering team. I don't see the need for having a whole lot of data engineers. I think that you're going to have thousands of data engineers without jobs here pretty soon, just because large language models can simply do the work of data engineering. Just as some background, even before Python was really big in the data science space, we used to actually have to develop our own data types, develop our own data frameworks for how you would do data engineering. And that was just that itself was a painstaking process. And then Python came out with your data libraries and data science libraries and data frames as an example, APIs. We're all designed for, sorry, I like a nice look at the beach here, so a little bit distracted. I guess so.",
+    "id": "ch4",
+    "spec": {
+      "title": "AI Disrupting Data Engineering",
+      "level": "Container",
+      "elements": [
+        {
+          "id": "e1",
+          "name": "data engineering role",
+          "type": "person",
+          "technology": "",
+          "description": "The role of data engineering, which is currently seen as a MySpace, is expected to grow and shift significantly."
+        },
+        {
+          "id": "e2",
+          "name": "large language models",
+          "type": "system",
+          "technology": "",
+          "description": "Large language models are expected to perform the work traditionally done by data engineers."
+        },
+        {
+          "id": "e3",
+          "name": "data engineers",
+          "type": "person",
+          "technology": "",
+          "description": "There will be thousands of data engineers without jobs due to AI automation."
+        },
+        {
+          "id": "e4",
+          "name": "data frameworks",
+          "type": "component",
+          "technology": "",
+          "description": "Previously, custom data frameworks had to be developed manually for data engineering."
+        },
+        {
+          "id": "e5",
+          "name": "data types",
+          "type": "component",
+          "technology": "",
+          "description": "Custom data types were also developed manually before modern tools."
+        }
+      ],
+      "relationships": [
+        {
+          "from": "e1",
+          "to": "e2",
+          "label": "will be replaced by",
+          "technology": ""
+        },
+        {
+          "from": "e3",
+          "to": "e2",
+          "label": "will become redundant due to",
+          "technology": ""
+        },
+        {
+          "from": "e4",
+          "to": "e5",
+          "label": "were part of",
+          "technology": ""
+        },
+        {
+          "from": "e1",
+          "to": "e4",
+          "label": "involves development of",
+          "technology": ""
+        },
+        {
+          "from": "e1",
+          "to": "e5",
+          "label": "involves development of",
+          "technology": ""
+        }
+      ],
+      "_relevance": {
+        "pass": false,
+        "relevance": 0.2,
+        "feedback": "The narration does not support the element 'MySpace' as a reference to the data engineering role, nor does it mention 'data frameworks' or 'data types' as manual development tasks, making the C4 spec inconsistent with the narration."
+      }
+    }
+  }
+]

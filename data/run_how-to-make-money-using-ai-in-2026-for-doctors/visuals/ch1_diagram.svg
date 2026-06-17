@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="768" viewBox="0 0 1344 768" font-family="Arial,sans-serif">
+<defs><radialGradient id="bg" cx="50%" cy="0%" r="100%"><stop offset="0%" stop-color="#15203a"/><stop offset="60%" stop-color="#0B1020"/><stop offset="100%" stop-color="#0B1020"/></radialGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B8DEF"/></marker></defs>
+<rect width="1344" height="768" fill="url(#bg)"/>
+<text x="70" y="100" font-size="36" font-weight="700" fill="#E8EEF9">The 2026 Crossroads</text>
+<rect x="70" y="116" width="120" height="5" rx="2" fill="#5B8DEF"/>
+<line x1="249.33333333333334" y1="310.0" x2="883.3333333333334" y2="542.0" stroke="#5B8DEF" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="515.8333333333334" y="411.0" width="101.0" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="566.3333333333334" y="426.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">surpassing</text>
+<line x1="672.0" y1="310.0" x2="883.3333333333334" y2="542.0" stroke="#5B8DEF" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="735.6666666666667" y="411.0" width="84.0" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="777.6666666666667" y="426.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">enabling</text>
+<line x1="1094.6666666666667" y1="310.0" x2="883.3333333333334" y2="542.0" stroke="#5B8DEF" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="934.25" y="411.0" width="109.5" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="989.0" y="426.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">challenging</text>
+<line x1="460.66666666666663" y1="542.0" x2="883.3333333333334" y2="542.0" stroke="#5B8DEF" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="630.0" y="527.0" width="84.0" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="672.0" y="542.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">defining</text>
+<rect x="70.0" y="232" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#5B8DEF" stroke-opacity="0.65"/>
+<rect x="70.0" y="232" width="6" height="156" rx="3" fill="#5B8DEF"/>
+<text x="94.0" y="272" font-size="21" font-weight="700" fill="#E8EEF9">AI Diagnoses</text>
+<text x="94.0" y="306" font-size="15" fill="#aab6d0">Correctly diagnosing more cases than</text>
+<text x="94.0" y="327" font-size="15" fill="#aab6d0">doctors by 2026</text>
+<rect x="492.6666666666667" y="232" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#5B8DEF" stroke-opacity="0.65"/>
+<rect x="492.6666666666667" y="232" width="6" height="156" rx="3" fill="#5B8DEF"/>
+<text x="516.6666666666667" y="272" font-size="21" font-weight="700" fill="#E8EEF9">FDA-Cleared AI Devices</text>
+<text x="516.6666666666667" y="306" font-size="15" fill="#aab6d0">Over 1,000 AI medical devices approved,</text>
+<text x="516.6666666666667" y="327" font-size="15" fill="#aab6d0">some diagnosing without physician review</text>
+<rect x="915.3333333333334" y="232" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#5B8DEF" stroke-opacity="0.65"/>
+<rect x="915.3333333333334" y="232" width="6" height="156" rx="3" fill="#5B8DEF"/>
+<text x="939.3333333333334" y="272" font-size="21" font-weight="700" fill="#E8EEF9">GPT-4 Performance</text>
+<text x="939.3333333333334" y="306" font-size="15" fill="#aab6d0">Outperformed doctors in clinical</text>
+<text x="939.3333333333334" y="327" font-size="15" fill="#aab6d0">trial—even with AI assistance</text>
+<rect x="281.3333333333333" y="464" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#5B8DEF" stroke-opacity="0.65"/>
+<rect x="281.3333333333333" y="464" width="6" height="156" rx="3" fill="#5B8DEF"/>
+<text x="305.3333333333333" y="504" font-size="21" font-weight="700" fill="#E8EEF9">Doctors in 2026</text>
+<text x="305.3333333333333" y="538" font-size="15" fill="#aab6d0">Question: not if AI replaces you, but if</text>
+<text x="305.3333333333333" y="559" font-size="15" fill="#aab6d0">you're still paid for tasks AI does</text>
+<text x="305.3333333333333" y="580" font-size="15" fill="#aab6d0">better</text>
+<rect x="704.0" y="464" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#5B8DEF" stroke-opacity="0.65"/>
+<rect x="704.0" y="464" width="6" height="156" rx="3" fill="#5B8DEF"/>
+<text x="728.0" y="504" font-size="21" font-weight="700" fill="#E8EEF9">The Stakes</text>
+<text x="728.0" y="538" font-size="15" fill="#aab6d0">What happens next?</text>
+<text x="70" y="730" font-size="17" fill="#8595B5" font-family="monospace">AI’s rise in medicine forces a reckoning: not if, but how and why humans remain relevant.</text>
+</svg>

@@ -1,0 +1,15 @@
+digraph C4 {
+graph [bgcolor="#0B1020", rankdir=TB, nodesep=0.55, ranksep=0.85, pad=0.5, fontname="Helvetica"];
+labelloc="t"; label=<<font color="#E8EEF9" point-size="22"><b>AI Scribing for Physicians: Time Reclamation and Market Impact</b></font><br/><font color="#8595B5" point-size="11">C4 model &#183; Context level</font>>;
+node [shape=box, style="rounded,filled", fontname="Helvetica", margin="0.20,0.14"];
+edge [color="#5b6b8c", fontname="Helvetica", fontsize=11, fontcolor="#9fb0d0", penwidth=1.3, arrowsize=0.8];
+"e1" [label=<<font point-size="9" color="#cbd5e1">&#171;Person&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Doctors</b></font><br/><font point-size="9" color="#aab6d0">Healthcare professionals who<br/>use AI scribing to reclaim<br/>time, reduce burnout, and<br/>improve clinical presence<br/>during patient visits.</font>>, fillcolor="#16335c", color="#5B8DEF", penwidth=1.7];
+"e2" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Ambient AI Scribes</b></font><br/><font point-size="9" color="#aab6d0">AI-powered systems that<br/>automatically generate<br/>clinical notes during patient<br/>encounters, reducing<br/>documentation burden.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e3" [label=<<font point-size="9" color="#cbd5e1">&#171;External System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Kaiser Permanente</b></font><br/><font point-size="9" color="#aab6d0">Healthcare organization that<br/>rolled out ambient AI scribing<br/>across 2.5 million patient<br/>encounters, demonstrating<br/>improved visit quality and<br/>time savings.</font>>, fillcolor="#262c3a", color="#8595B5", penwidth=1.7];
+"e4" [label=<<font point-size="9" color="#cbd5e1">&#171;Person&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Patients</b></font><br/><font point-size="9" color="#aab6d0">Individuals receiving care<br/>during visits where AI scribes<br/>assist doctors with<br/>documentation.</font>>, fillcolor="#16335c", color="#5B8DEF", penwidth=1.7];
+"e5" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>AI Scribing Market</b></font><br/><font point-size="9" color="#aab6d0">Fast-growing segment of health<br/>IT with $397M in 2024 and<br/>projected $2.96B by 2033,<br/>representing the commercial<br/>ecosystem capturing value from<br/>AI scribing.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e1" -> "e2" [label=<use>];
+"e2" -> "e3" [label=<deployed by>];
+"e1" -> "e4" [label=<interact with during visits>];
+"e2" -> "e5" [label=<drives growth in>];
+}

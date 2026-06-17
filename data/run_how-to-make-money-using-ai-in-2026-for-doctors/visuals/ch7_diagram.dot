@@ -1,0 +1,16 @@
+digraph C4 {
+graph [bgcolor="#0B1020", rankdir=TB, nodesep=0.55, ranksep=0.85, pad=0.5, fontname="Helvetica"];
+labelloc="t"; label=<<font color="#E8EEF9" point-size="22"><b>Ambient Scribe System for Clinical Documentation</b></font><br/><font color="#8595B5" point-size="11">C4 model &#183; Context level</font>>;
+node [shape=box, style="rounded,filled", fontname="Helvetica", margin="0.20,0.14"];
+edge [color="#5b6b8c", fontname="Helvetica", fontsize=11, fontcolor="#9fb0d0", penwidth=1.3, arrowsize=0.8];
+"e1" [label=<<font point-size="9" color="#cbd5e1">&#171;Person&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Doctor</b></font><br/><font point-size="9" color="#aab6d0">The primary user of the<br/>ambient scribe system, who<br/>benefits from reduced<br/>documentation time and<br/>reclaimed after-hours work.</font>>, fillcolor="#16335c", color="#5B8DEF", penwidth=1.7];
+"e2" [label=<<font point-size="9" color="#cbd5e1">&#171;Software System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Ambient Scribe System</b></font><br/><font point-size="9" color="#aab6d0">A software system that<br/>automates clinical<br/>documentation by capturing<br/>patient visits and generating<br/>notes, reducing documentation<br/>time by 41 seconds per note.</font>>, fillcolor="#173a5e", color="#4f9be0", penwidth=1.7];
+"e3" [label=<<font point-size="9" color="#cbd5e1">&#171;Person&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Patient</b></font><br/><font point-size="9" color="#aab6d0">The individual whose visit is<br/>documented, with their billing<br/>code and next appointment<br/>recorded in the system.</font>>, fillcolor="#16335c", color="#5B8DEF", penwidth=1.7];
+"e4" [label=<<font point-size="9" color="#cbd5e1">&#171;Container&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>Clinical Workflow System</b></font><br/><font point-size="9" color="#aab6d0">The environment where patient<br/>data, including billing codes<br/>and next visit scheduling, is<br/>managed and integrated with<br/>documentation.</font>>, fillcolor="#14324d", color="#438DD5", penwidth=1.7];
+"e5" [label=<<font point-size="9" color="#cbd5e1">&#171;External System&#187;</font><br/><font point-size="14" color="#E8EEF9"><b>After-Hours Work</b></font><br/><font point-size="9" color="#aab6d0">The time previously spent on<br/>documentation outside of<br/>regular hours, now reclaimed<br/>through the use of the ambient<br/>scribe.</font>>, fillcolor="#262c3a", color="#8595B5", penwidth=1.7];
+"e1" -> "e2" [label=<uses>];
+"e2" -> "e3" [label=<documents>];
+"e2" -> "e4" [label=<integrates with>];
+"e1" -> "e5" [label=<reclaims time from>];
+"e5" -> "e1" [label=<enables growth and reduced burnout for>];
+}

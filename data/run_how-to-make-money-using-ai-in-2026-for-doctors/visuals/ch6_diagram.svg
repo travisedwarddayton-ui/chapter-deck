@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="768" viewBox="0 0 1344 768" font-family="Arial,sans-serif">
+<defs><radialGradient id="bg" cx="50%" cy="0%" r="100%"><stop offset="0%" stop-color="#15203a"/><stop offset="60%" stop-color="#0B1020"/><stop offset="100%" stop-color="#0B1020"/></radialGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FB7185"/></marker></defs>
+<rect width="1344" height="768" fill="url(#bg)"/>
+<text x="70" y="100" font-size="36" font-weight="700" fill="#E8EEF9">Integrated AI Workflow in a Real-World Clinic</text>
+<rect x="70" y="116" width="120" height="5" rx="2" fill="#FB7185"/>
+<line x1="249.33333333333334" y1="310.0" x2="672.0" y2="310.0" stroke="#FB7185" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="363.4166666666667" y="295.0" width="194.5" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="460.6666666666667" y="310.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">Screening integration</text>
+<line x1="249.33333333333334" y1="310.0" x2="1094.6666666666667" y2="310.0" stroke="#FB7185" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="562.0" y="295.0" width="220.0" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="672.0" y="310.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">Documentation automation</text>
+<line x1="249.33333333333334" y1="310.0" x2="249.33333333333334" y2="542.0" stroke="#FB7185" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="156.33333333333334" y="411.0" width="186.0" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="249.33333333333334" y="426.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">Notetaking reduction</text>
+<line x1="249.33333333333334" y1="310.0" x2="672.0" y2="542.0" stroke="#FB7185" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="337.9166666666667" y="411.0" width="245.5" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="460.6666666666667" y="426.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">Coding accuracy enhancement</text>
+<line x1="672.0" y1="310.0" x2="1094.6666666666667" y2="542.0" stroke="#FB7185" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="828.5833333333334" y="411.0" width="109.5" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="883.3333333333334" y="426.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">AI layering</text>
+<line x1="1094.6666666666667" y1="310.0" x2="1094.6666666666667" y2="542.0" stroke="#FB7185" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="1039.9166666666667" y="411.0" width="109.5" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="1094.6666666666667" y="426.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">AI layering</text>
+<line x1="249.33333333333334" y1="542.0" x2="1094.6666666666667" y2="542.0" stroke="#FB7185" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="617.25" y="527.0" width="109.5" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="672.0" y="542.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">AI layering</text>
+<line x1="672.0" y1="542.0" x2="1094.6666666666667" y2="542.0" stroke="#FB7185" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="828.5833333333334" y="527.0" width="109.5" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="883.3333333333334" y="542.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">AI layering</text>
+<rect x="70.0" y="232" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#FB7185" stroke-opacity="0.65"/>
+<rect x="70.0" y="232" width="6" height="156" rx="3" fill="#FB7185"/>
+<text x="94.0" y="272" font-size="21" font-weight="700" fill="#E8EEF9">Primary Care Clinic Before</text>
+<text x="94.0" y="298" font-size="21" font-weight="700" fill="#E8EEF9">AI Integration</text>
+<text x="94.0" y="332" font-size="15" fill="#aab6d0">Manual documentation, high time burden,</text>
+<text x="94.0" y="353" font-size="15" fill="#aab6d0">variable coding accuracy, limited</text>
+<text x="94.0" y="374" font-size="15" fill="#aab6d0">screening for diabetic retinopathy.</text>
+<rect x="492.6666666666667" y="232" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#FB7185" stroke-opacity="0.65"/>
+<rect x="492.6666666666667" y="232" width="6" height="156" rx="3" fill="#FB7185"/>
+<text x="516.6666666666667" y="272" font-size="21" font-weight="700" fill="#E8EEF9">FDA-authorized IDx-DR for</text>
+<text x="516.6666666666667" y="298" font-size="21" font-weight="700" fill="#E8EEF9">Diabetic Retinopathy…</text>
+<text x="516.6666666666667" y="332" font-size="15" fill="#aab6d0">Detected more-than-mild diabetic</text>
+<text x="516.6666666666667" y="353" font-size="15" fill="#aab6d0">retinopathy with 87.2% sensitivity and</text>
+<text x="516.6666666666667" y="374" font-size="15" fill="#aab6d0">90.7% specificity across 10 real-world</text>
+<rect x="915.3333333333334" y="232" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#FB7185" stroke-opacity="0.65"/>
+<rect x="915.3333333333334" y="232" width="6" height="156" rx="3" fill="#FB7185"/>
+<text x="939.3333333333334" y="272" font-size="21" font-weight="700" fill="#E8EEF9">Ambient AI Scribes at</text>
+<text x="939.3333333333334" y="298" font-size="21" font-weight="700" fill="#E8EEF9">Kaiser Permanente</text>
+<text x="939.3333333333334" y="332" font-size="15" fill="#aab6d0">7,260 physicians saved 16,000</text>
+<text x="939.3333333333334" y="353" font-size="15" fill="#aab6d0">documentation hours in 15 months; 88%</text>
+<text x="939.3333333333334" y="374" font-size="15" fill="#aab6d0">reported improved visits.</text>
+<rect x="70.0" y="464" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#FB7185" stroke-opacity="0.65"/>
+<rect x="70.0" y="464" width="6" height="156" rx="3" fill="#FB7185"/>
+<text x="94.0" y="504" font-size="21" font-weight="700" fill="#E8EEF9">Suki AI Notetaking in Phyx</text>
+<text x="94.0" y="530" font-size="21" font-weight="700" fill="#E8EEF9">Primary Care</text>
+<text x="94.0" y="564" font-size="15" fill="#aab6d0">Cut notetaking time by 41%—reclaiming</text>
+<text x="94.0" y="585" font-size="15" fill="#aab6d0">nearly 50 minutes per day.</text>
+<rect x="492.6666666666667" y="464" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#FB7185" stroke-opacity="0.65"/>
+<rect x="492.6666666666667" y="464" width="6" height="156" rx="3" fill="#FB7185"/>
+<text x="516.6666666666667" y="504" font-size="21" font-weight="700" fill="#E8EEF9">CodaMetrix Coding</text>
+<text x="516.6666666666667" y="530" font-size="21" font-weight="700" fill="#E8EEF9">Automation in Epic Toolbox</text>
+<text x="516.6666666666667" y="564" font-size="15" fill="#aab6d0">Achieved 98% coding accuracy and over 96%</text>
+<text x="516.6666666666667" y="585" font-size="15" fill="#aab6d0">automation in live production.</text>
+<rect x="915.3333333333334" y="464" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#FB7185" stroke-opacity="0.65"/>
+<rect x="915.3333333333334" y="464" width="6" height="156" rx="3" fill="#FB7185"/>
+<text x="939.3333333333334" y="504" font-size="21" font-weight="700" fill="#E8EEF9">Integrated Clinic Workflow</text>
+<text x="939.3333333333334" y="530" font-size="21" font-weight="700" fill="#E8EEF9">with AI Layering</text>
+<text x="939.3333333333334" y="564" font-size="15" fill="#aab6d0">Combined precision, compliance, and</text>
+<text x="939.3333333333334" y="585" font-size="15" fill="#aab6d0">revenue gains—scaling efficiency across</text>
+<text x="939.3333333333334" y="606" font-size="15" fill="#aab6d0">screening, documentation, and coding.</text>
+<text x="70" y="730" font-size="17" fill="#8595B5" font-family="monospace">Before: fragmented, time-intensive processes. After: AI-integrated workflow with enhanced detection, documentation, and coding—proven in real-world clinics.</text>
+</svg>

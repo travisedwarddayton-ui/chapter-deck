@@ -1,0 +1,212 @@
+{
+  "ch1": {
+    "focus": "A striking, TRUE statistic that sets the stakes: AI can already match or exceed clinicians on a bounded diagnostic task.",
+    "claims": [
+      {
+        "fact": "In a randomized clinical trial, GPT-4 working alone scored higher on diagnostic reasoning than physicians using conventional resources, and physicians given access to GPT-4 did not significantly improve over physicians without it.",
+        "value": "GPT-4 alone median 92% vs physicians 74% (16-percentage-point absolute difference, 95% CI 2-30, P=.03); physician+GPT-4 group only 2 points above control (P=.60); n=50 physicians",
+        "source_name": "JAMA Network Open (2024) - Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial",
+        "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2825395"
+      },
+      {
+        "fact": "The FDA's list of authorized AI/ML-enabled medical devices reached 1,016 by the end of 2024, showing AI is already embedded across clinical practice, not theoretical.",
+        "value": "1,016 FDA-authorized AI/ML-enabled medical devices as of December 2024",
+        "source_name": "npj Digital Medicine (2025) - How AI is used in FDA-authorized medical devices: a taxonomy across 1,016 authorizations",
+        "source_url": "https://www.nature.com/articles/s41746-025-01800-1"
+      },
+      {
+        "fact": "An autonomous AI system is FDA-cleared to diagnose disease without any physician interpreting the image - the first device authorized to make a diagnosis without physician input.",
+        "value": "FDA De Novo authorization granted April 2018 to IDx-DR (now LumineticsCore)",
+        "source_name": "Digital Diagnostics - FDA permits marketing of LumineticsCore (formerly IDx-DR)",
+        "source_url": "https://www.digitaldiagnostics.com/fda-permits-marketing-of-lumineticscore-formerly-known-as-idx-dr-for-automated-detection-of-diabetic-retinopathy-in-primary-care/"
+      }
+    ]
+  },
+  "ch2": {
+    "focus": "Core thesis: doctors can save time and capture value by using AI to automate high-volume, low-complexity documentation and admin work.",
+    "claims": [
+      {
+        "fact": "At Kaiser Permanente's Permanente Medical Group, an ambient AI scribe used across more than 2.5 million encounters saved clinicians measurable documentation time and was rated positively by the large majority of physicians.",
+        "value": "Used by 7,260 physicians across 2,576,627 encounters (Oct 2023-Dec 2024); 88% reported positive impact on visit interactions; ~16,000 hours of documentation time saved in the pilot analysis",
+        "source_name": "NEJM Catalyst (2024) - Ambient Artificial Intelligence Scribes to Alleviate the Burden of Clinical Documentation (Tierney et al.)",
+        "source_url": "https://catalyst.nejm.org/doi/full/10.1056/CAT.23.0404"
+      },
+      {
+        "fact": "In a randomized controlled trial, ambient AI scribes significantly improved physician burnout and well-being measures even where average documentation-time reduction was modest, showing real value beyond raw minutes.",
+        "value": "n=238 physicians; Mini-Z burnout total score improved +2.76 (95% CI 1.41-4.10) for scribe users; work-exhaustion and task-load scores both fell significantly",
+        "source_name": "NEJM AI (2025) - A Randomized Clinical Trial of Two Ambient Artificial Intelligence Scribes (PMC12265753)",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12265753/"
+      },
+      {
+        "fact": "The market is validating this thesis with capital: AI-enabled medical scribing is one of the fastest-growing health-IT segments, signaling that documentation automation is where buyers are actually spending.",
+        "value": "U.S. AI medical scribing market $397M in 2024, projected to $2.96B by 2033 (25.1% CAGR); overall AI-in-healthcare market projected to reach $187.7B by 2030 (38.5% CAGR)",
+        "source_name": "Grand View Research / PR Newswire - AI In Healthcare Market and U.S. AI In Medical Scribing Market reports",
+        "source_url": "https://www.prnewswire.com/news-releases/ai-in-healthcare-market-size-to-reach-187-7-billion-by-2030-at-cagr-38-5---grand-view-research-inc-302439558.html"
+      }
+    ]
+  },
+  "ch3": {
+    "focus": "The real problem today: documentation and administrative burden drives burnout, and naive bolt-on AI does not automatically deliver ROI.",
+    "claims": [
+      {
+        "fact": "Primary care physicians spend more time in the EHR than they spend seeing patients - a large chunk of it on documentation alone.",
+        "value": "For every 8 hours of patient visits, primary care physicians spend 5.3 additional hours in the EHR, including 2.1 hours on clinical documentation (2024 Annals of Family Medicine analysis, cited by AMA)",
+        "source_name": "American Medical Association - Doctors work fewer hours, but the EHR still follows them home",
+        "source_url": "https://www.ama-assn.org/practice-management/physician-health/doctors-work-fewer-hours-ehr-still-follows-them-home"
+      },
+      {
+        "fact": "Physician burnout remains widespread even as it declines from its pandemic peak, and excessive administrative tasks are a named driver.",
+        "value": "43.2% of physicians reported at least one burnout symptom in 2024 (down from 48.2% in 2023 and the 2021-22 peak); AMA Organizational Biopsy survey",
+        "source_name": "American Medical Association - Physician burnout rate continues to decline, falling to nearly 42%",
+        "source_url": "https://www.ama-assn.org/practice-management/physician-health/physician-burnout-rate-continues-decline-falling-nearly-42"
+      },
+      {
+        "fact": "Prior authorization alone consumes a large, recurring block of physician and staff time every week - the kind of high-volume admin work AI is built to absorb.",
+        "value": "Completing prior authorizations takes an average of 13 hours of physician-and-staff time per week, with an average of 39 PA requests per physician per week (AMA 2024 PA survey)",
+        "source_name": "American Medical Association - AMA survey: Prior authorization reform pledge falls short with physicians",
+        "source_url": "https://www.ama-assn.org/press-center/ama-press-releases/ama-survey-prior-authorization-reform-pledge-falls-short-physicians"
+      },
+      {
+        "fact": "Bolt-on AI is not a guaranteed win: a longitudinal NEJM AI study found an ambient documentation tool did not produce significant efficiency improvements across the board, proving ROI depends on workflow fit, not the tool alone.",
+        "value": "Atrium Health deployment of an ambient AI copilot showed no significant improvement in key efficiency metrics organization-wide; documentation-time reduction was 1.7% and not statistically significant",
+        "source_name": "NEJM AI (2025) - Does AI-Powered Clinical Documentation Enhance Clinician Efficiency? A Longitudinal Study",
+        "source_url": "https://ai.nejm.org/doi/abs/10.1056/AIoa2400659"
+      }
+    ]
+  },
+  "ch4": {
+    "focus": "Reframe: AI augments clinicians rather than replacing them; the value and the regulatory model are built around human oversight (with bounded autonomous exceptions).",
+    "claims": [
+      {
+        "fact": "In the diagnostic-reasoning RCT, the strong standalone performance of the model did NOT transfer to better physician decisions, underscoring that value comes from designing the human-AI workflow, not from swapping the human out.",
+        "value": "Physician+GPT-4 group scored a non-significant 2 percentage points above physicians with conventional resources (95% CI -4 to 8; P=.60), despite GPT-4 alone scoring 16 points higher",
+        "source_name": "JAMA Network Open (2024) - Large Language Model Influence on Diagnostic Reasoning",
+        "source_url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2825395"
+      },
+      {
+        "fact": "A meta-analysis comparing generative AI and physicians found no overall significant performance difference and AI lagging experienced specialists - i.e., the evidence supports augmentation, not replacement.",
+        "value": "No significant overall diagnostic-performance difference between generative AI and physicians, and AI did not outperform expert physicians",
+        "source_name": "npj Digital Medicine (2025) - Systematic review and meta-analysis of diagnostic performance comparison between generative AI and physicians",
+        "source_url": "https://www.nature.com/articles/s41746-025-01543-z"
+      },
+      {
+        "fact": "The FDA's autonomous-diagnostic model still defines a narrow, bounded scope (one disease, primary-care screening) with everything else routed to a clinician - regulation enshrines augmentation as the default and full autonomy as the exception.",
+        "value": "LumineticsCore is authorized only to autonomously detect 'more than mild diabetic retinopathy' (ETDRS level 35+) in undiagnosed adults; positive/uncertain cases are still referred to an eye specialist",
+        "source_name": "Digital Diagnostics - LumineticsCore product page",
+        "source_url": "https://www.digitaldiagnostics.com/products/eye-disease/lumineticscore/"
+      },
+      {
+        "fact": "Physicians themselves are wary of AI used WITHOUT clinician oversight, reinforcing that the trusted model is human-in-the-loop augmentation - the opposite of replacement.",
+        "value": "61% of physicians are concerned that health plans' use of AI is increasing prior-authorization denials (AMA 2024 survey)",
+        "source_name": "American Medical Association - Physicians concerned AI increases prior authorization denials",
+        "source_url": "https://www.ama-assn.org/press-center/ama-press-releases/physicians-concerned-ai-increases-prior-authorization-denials"
+      }
+    ]
+  },
+  "ch5": {
+    "focus": "The real product/architecture categories that work, with named products and documented capabilities.",
+    "claims": [
+      {
+        "fact": "Ambient clinical documentation (AI scribes): Microsoft/Nuance Dragon Ambient eXperience (DAX) Copilot listens to the patient-clinician conversation and auto-drafts the clinical note inside the EHR; it is a named, deployed product evaluated in peer-reviewed RCTs.",
+        "value": "Microsoft DAX Copilot (formerly Nuance DAX); tested head-to-head with Nabla in an NEJM AI RCT of 238 physicians",
+        "source_name": "NEJM AI (2025) - A Randomized Clinical Trial of Two Ambient Artificial Intelligence Scribes",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12265753/"
+      },
+      {
+        "fact": "Ambient documentation + revenue-cycle/coding capture: Abridge generates documentation from conversation, is integrated into Epic, and has expanded into real-time billing-code validation, ICD coding and prior-authorization support.",
+        "value": "Abridge - Epic-integrated ambient AI; expanded in 2025 into revenue-cycle intelligence (real-time billing-code validation) and into real-time prior authorization (Highmark Health collaboration)",
+        "source_name": "Fierce Healthcare - Highmark Health taps Abridge to build real-time prior authorization using AI",
+        "source_url": "https://www.fiercehealthcare.com/health-tech/highmark-health-taps-abridge-build-real-time-prior-authorization-using-ai"
+      },
+      {
+        "fact": "Autonomous revenue-cycle / medical coding: CodaMetrix (CMX) provides AI that autonomously assigns medical codes from the clinical record at production scale, and earned Epic Toolbox designation for the fully-autonomous coding category.",
+        "value": "CodaMetrix - achieved Epic Toolbox designation (Aug 2024) for fully autonomous coding; used in production by 200+ hospitals",
+        "source_name": "CodaMetrix - CodaMetrix's AI Platform Now Available in Epic Toolbox",
+        "source_url": "https://www.codametrix.com/codametrixs-ai-platform-now-available-in-epic-toolbox-to-transform-20b-medical-coding-sector/"
+      },
+      {
+        "fact": "Autonomous diagnostics at the point of care: LumineticsCore delivers a diabetic-retinopathy diagnosis in primary care without specialist overread or telemedicine callback.",
+        "value": "LumineticsCore returns a diagnostic result within ~30 seconds of image submission, with no specialist overread required",
+        "source_name": "Digital Diagnostics - LumineticsCore product page",
+        "source_url": "https://www.digitaldiagnostics.com/products/eye-disease/lumineticscore/"
+      },
+      {
+        "fact": "Clinical decision support (CDS) is a distinct, growing category, and vendors are tying ambient AI to vetted clinical-reference content to ground recommendations.",
+        "value": "Abridge expanded clinical decision support via an UpToDate partnership plus NEJM/JAMA content tie-ups",
+        "source_name": "Fierce Healthcare - Abridge expands clinical decision support solution with UpToDate partnership",
+        "source_url": "https://www.fiercehealthcare.com/ai-and-machine-learning/abridge-expands-clinical-decision-support-capabilities-uptodate-partnership"
+      }
+    ]
+  },
+  "ch6": {
+    "focus": "Concrete, named, verifiable examples with REAL numbers - the beat that must not be faked.",
+    "claims": [
+      {
+        "fact": "FDA-authorized autonomous AI (IDx-DR / LumineticsCore) detected more-than-mild diabetic retinopathy in primary care with these exact, published pivotal-trial metrics.",
+        "value": "Sensitivity 87.2% (95% CI 81.8-91.2%), specificity 90.7% (95% CI 88.3-92.7%), imageability 96.1% (95% CI 94.6-97.3%); 900 subjects enrolled across 10 primary care sites, 819 fully analyzable",
+        "source_name": "npj Digital Medicine (2018) - Pivotal trial of an autonomous AI-based diagnostic system for detection of diabetic retinopathy in primary care offices (Abramoff et al.), PMC6550188",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6550188/"
+      },
+      {
+        "fact": "Named ambient-scribe RCT with concrete documentation-time numbers: Nabla cut time-in-note significantly; Microsoft DAX did not - a real, mixed, verifiable result.",
+        "value": "Nabla: 9.5% decrease in time-in-note vs control (95% CI -17.2% to -1.8%), ~4m30s to ~3m49s per note; DAX: -1.7% (NS, 95% CI -9.4% to +5.9%); n=238 physicians, 14 specialties",
+        "source_name": "NEJM AI (2025) - A Randomized Clinical Trial of Two Ambient Artificial Intelligence Scribes (PMC12265753)",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12265753/"
+      },
+      {
+        "fact": "Real-world health-system deployment of an ambient AI scribe with hard aggregate numbers: Kaiser Permanente's Permanente Medical Group.",
+        "value": "7,260 physicians, 2,576,627 patient encounters (Oct 2023-Dec 2024); ~16,000 documentation-hours saved in the pilot analysis; 88% of physicians reported positive impact on visit interactions",
+        "source_name": "NEJM Catalyst (2024) - Ambient Artificial Intelligence Scribes to Alleviate the Burden of Clinical Documentation (Tierney et al.)",
+        "source_url": "https://catalyst.nejm.org/doi/full/10.1056/CAT.23.0404"
+      },
+      {
+        "fact": "Autonomous medical-coding vendor with published performance and adoption claims (vendor-stated capability metrics, clearly attributed).",
+        "value": "CodaMetrix reports ~98% average coding accuracy and >96% automation rate in full production, and Epic Toolbox designation for fully autonomous coding (Aug 2024)",
+        "source_name": "CodaMetrix - AI Platform Now Available in Epic Toolbox (company announcement)",
+        "source_url": "https://www.codametrix.com/codametrixs-ai-platform-now-available-in-epic-toolbox-to-transform-20b-medical-coding-sector/"
+      },
+      {
+        "fact": "Independent (non-vendor) evaluation of an ambient AI scribe with concrete reductions: the Phyx Primary Care study of Suki.",
+        "value": "Physicians reduced notetaking time 41% and recovered ~48 minutes/day of after-hours work; majority reported improved note quality",
+        "source_name": "Fierce Healthcare - reporting on the Phyx Primary Care ambient-scribe study (Suki)",
+        "source_url": "https://www.fiercehealthcare.com/ai-and-machine-learning/ambient-scribes-decrease-burnout-60-small-primary-care-providers-phyx"
+      }
+    ]
+  },
+  "ch7": {
+    "focus": "The payoff: credible, realistic time-savings and ROI a clinician can expect from AI documentation automation.",
+    "claims": [
+      {
+        "fact": "Per-note documentation time can realistically drop on the order of ~10% with a well-fitted ambient scribe (Nabla in the NEJM AI RCT) - a modest but real, controlled estimate.",
+        "value": "9.5% reduction in time-in-note vs control (Nabla), roughly 41 seconds saved per note (4m30s to 3m49s)",
+        "source_name": "NEJM AI (2025) - A Randomized Clinical Trial of Two Ambient Artificial Intelligence Scribes",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12265753/"
+      },
+      {
+        "fact": "Independent evaluation shows larger real-world gains when adoption is strong: meaningful daily after-hours time recovered.",
+        "value": "41% reduction in notetaking time and ~48 minutes/day of after-hours ('pajama time') work recovered (Phyx Primary Care study of Suki)",
+        "source_name": "Fierce Healthcare - reporting on Phyx Primary Care ambient-scribe study",
+        "source_url": "https://www.fiercehealthcare.com/ai-and-machine-learning/ambient-scribes-decrease-burnout-60-small-primary-care-providers-phyx"
+      },
+      {
+        "fact": "The most reliable payoff is well-being / burnout reduction, which an RCT measured directly - the gain that translates into retention and sustainable practice value.",
+        "value": "Mini-Z burnout total score improved +2.76 (95% CI 1.41-4.10) for ambient-scribe users vs control; significant reductions in work exhaustion and task load",
+        "source_name": "NEJM AI (2025) - A Randomized Clinical Trial of Two Ambient Artificial Intelligence Scribes",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12265753/"
+      },
+      {
+        "fact": "Context for ROI ceiling: the admin time available to reclaim is large, so even partial automation compounds - PCPs carry 5.3 EHR hours per 8 patient-hours and ~13 staff-hours/week of prior auth.",
+        "value": "5.3 EHR hours per 8 patient-care hours (2.1 on documentation); ~13 hours/week on prior authorization per physician",
+        "source_name": "American Medical Association - EHR time and prior authorization burden",
+        "source_url": "https://www.ama-assn.org/practice-management/physician-health/doctors-work-fewer-hours-ehr-still-follows-them-home"
+      }
+    ]
+  },
+  "excluded_unverifiable": [
+    "Suki '72% reduction in documentation time' - widely repeated marketing claim but could NOT be traced to a peer-reviewed or otherwise reputable primary source; the strongest independently-evaluated figure found was 41% (Phyx) / 26.8% (KLAS), so 72% was excluded.",
+    "Abridge 'saved providers an average of two hours per day in 2023' - appeared only in secondary/analyst write-ups (Contrary Research) attributing it to the company, not in a primary study or official Abridge methodology page; excluded as not independently verifiable.",
+    "Cooper University Health 'saved 4.15 minutes per patient' and Cleveland Clinic '14 minutes per day' and Mercy 'two hours per 12-hour shift' - these appeared only in a vendor/blog roundup (Commure) and an AHA market-scan, without an underlying primary methodology document I could verify; excluded in favor of the peer-reviewed RCT and NEJM numbers.",
+    "Any single headline 'AI in healthcare will be worth $X / save the system $Y trillion' macro figure - not used because such totals were not traceable to a consistent reputable primary methodology; only the Grand View Research market-size figures (clearly attributed as analyst forecasts) were retained.",
+    "Specific physician burnout-REDUCTION percentage attributable to the Kaiser/Tierney ambient scribe - the study reports time saved and 88% positive-impact, but a clean isolated 'burnout fell X%' figure for that deployment was not found, so only the verified RCT burnout-score deltas (NEJM AI, PMC12265753) are used for burnout effect size."
+  ]
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1344" height="768" viewBox="0 0 1344 768" font-family="Arial,sans-serif">
+<defs><radialGradient id="bg" cx="50%" cy="0%" r="100%"><stop offset="0%" stop-color="#15203a"/><stop offset="60%" stop-color="#0B1020"/><stop offset="100%" stop-color="#0B1020"/></radialGradient>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2DD4BF"/></marker></defs>
+<rect width="1344" height="768" fill="url(#bg)"/>
+<text x="70" y="100" font-size="36" font-weight="700" fill="#E8EEF9">The Broken Workflow in Modern Medicine</text>
+<rect x="70" y="116" width="120" height="5" rx="2" fill="#2DD4BF"/>
+<line x1="249.33333333333334" y1="310.0" x2="672.0" y2="310.0" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="397.4166666666667" y="295.0" width="126.5" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="460.6666666666667" y="310.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">Translates to</text>
+<line x1="672.0" y1="310.0" x2="1094.6666666666667" y2="310.0" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="786.0833333333334" y="295.0" width="194.5" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="883.3333333333334" y="310.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">Adds to weekly burden</text>
+<line x1="1094.6666666666667" y1="310.0" x2="249.33333333333334" y2="542.0" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="604.5" y="411.0" width="135.0" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="672.0" y="426.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">Contributes to</text>
+<line x1="249.33333333333334" y1="542.0" x2="672.0" y2="542.0" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="291.1666666666667" y="527.0" width="339.0" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="460.6666666666667" y="542.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">Despite intervention, burnout persists</text>
+<line x1="672.0" y1="542.0" x2="1094.6666666666667" y2="542.0" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="2.5" marker-end="url(#ar)"/>
+<rect x="756.3333333333334" y="527.0" width="254.0" height="22" rx="6" fill="#0B1020" opacity="0.82"/>
+<text x="883.3333333333334" y="542.0" font-size="15" fill="#9fb0d0" text-anchor="middle" font-family="monospace">Requires rethinking workflow</text>
+<rect x="70.0" y="232" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#2DD4BF" stroke-opacity="0.65"/>
+<rect x="70.0" y="232" width="6" height="156" rx="3" fill="#2DD4BF"/>
+<text x="94.0" y="272" font-size="21" font-weight="700" fill="#E8EEF9">8 hours patient care</text>
+<rect x="492.6666666666667" y="232" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#2DD4BF" stroke-opacity="0.65"/>
+<rect x="492.6666666666667" y="232" width="6" height="156" rx="3" fill="#2DD4BF"/>
+<text x="516.6666666666667" y="272" font-size="21" font-weight="700" fill="#E8EEF9">5 hours EHR documentation</text>
+<text x="516.6666666666667" y="306" font-size="15" fill="#aab6d0">Includes 2 hours just on documentation</text>
+<rect x="915.3333333333334" y="232" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#2DD4BF" stroke-opacity="0.65"/>
+<rect x="915.3333333333334" y="232" width="6" height="156" rx="3" fill="#2DD4BF"/>
+<text x="939.3333333333334" y="272" font-size="21" font-weight="700" fill="#E8EEF9">13 hours weekly prior</text>
+<text x="939.3333333333334" y="298" font-size="21" font-weight="700" fill="#E8EEF9">authorization</text>
+<rect x="70.0" y="464" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#2DD4BF" stroke-opacity="0.65"/>
+<rect x="70.0" y="464" width="6" height="156" rx="3" fill="#2DD4BF"/>
+<text x="94.0" y="504" font-size="21" font-weight="700" fill="#E8EEF9">43.2% burnout rate</text>
+<text x="94.0" y="538" font-size="15" fill="#aab6d0">Driven by administrative overload</text>
+<rect x="492.6666666666667" y="464" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#2DD4BF" stroke-opacity="0.65"/>
+<rect x="492.6666666666667" y="464" width="6" height="156" rx="3" fill="#2DD4BF"/>
+<text x="516.6666666666667" y="504" font-size="21" font-weight="700" fill="#E8EEF9">Ambient AI copilot</text>
+<text x="516.6666666666667" y="530" font-size="21" font-weight="700" fill="#E8EEF9">implementation</text>
+<text x="516.6666666666667" y="564" font-size="15" fill="#aab6d0">Did not significantly reduce</text>
+<text x="516.6666666666667" y="585" font-size="15" fill="#aab6d0">documentation time</text>
+<rect x="915.3333333333334" y="464" width="358.6666666666667" height="156" rx="16" fill="#161F38" stroke="#2DD4BF" stroke-opacity="0.65"/>
+<rect x="915.3333333333334" y="464" width="6" height="156" rx="3" fill="#2DD4BF"/>
+<text x="939.3333333333334" y="504" font-size="21" font-weight="700" fill="#E8EEF9">Rebuilt practice around</text>
+<text x="939.3333333333334" y="530" font-size="21" font-weight="700" fill="#E8EEF9">meaningful time</text>
+<text x="939.3333333333334" y="564" font-size="15" fill="#aab6d0">Focus on what matters, not just</text>
+<text x="939.3333333333334" y="585" font-size="15" fill="#aab6d0">time-saving</text>
+<text x="70" y="730" font-size="17" fill="#8595B5" font-family="monospace">The current path in medicine is a cycle of administrative overload—where time spent on systems undermines healing. True change begins not with tools, but with redesigning the day around care.</text>
+</svg>
